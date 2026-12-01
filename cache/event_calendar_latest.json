@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-01 09:16 KST",
-  "range_start": "2025-12-01",
-  "range_end": "2027-12-01",
+  "collected_at": "2026-12-02 02:48 KST",
+  "range_start": "2025-12-02",
+  "range_end": "2027-12-02",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -4603,7 +4603,7 @@
       "time_kst": "시간 미정",
       "symbol": "AZN",
       "name": "아스트라제네카",
-      "detail": "2026년 4분기 · 예상 EPS 2.24",
+      "detail": "2026년 4분기 · 예상 EPS 1.33",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -5278,11 +5278,26 @@
       "time_kst": "06:00 KST · 장 마감 후",
       "symbol": "DELL",
       "name": "델테크놀로지",
-      "detail": "2027년 4분기 · 예상 EPS 8.58",
+      "detail": "2027년 4분기 · 예상 EPS 8.57",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/DELL/"
+    },
+    {
+      "id": "2027-03-02|실적|avgo|브로드컴 실적 발표",
+      "date": "2027-03-02",
+      "title": "브로드컴 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "AVGO",
+      "name": "브로드컴",
+      "detail": "예상 EPS 4.1471",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
     },
     {
       "id": "2027-03-02|실적|crwd|크라우드 스트라이크 홀딩스 실적 발표",
@@ -5398,6 +5413,6 @@
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
     "Yahoo Finance": "ok:290",
-    "Finnhub": "ok:10"
+    "Finnhub": "ok:11"
   }
 }
