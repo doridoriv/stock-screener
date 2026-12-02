@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-02 02:48 KST",
+  "collected_at": "2026-12-02 18:18 KST",
   "range_start": "2025-12-02",
   "range_end": "2027-12-02",
   "events": [
@@ -2698,7 +2698,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "MS",
       "name": "모간스탠리",
-      "detail": "2026년 4분기 · 예상 EPS 2.94",
+      "detail": "2026년 4분기 · 예상 EPS 2.93",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2803,7 +2803,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "GS",
       "name": "골드만삭스",
-      "detail": "2026년 4분기 · 예상 EPS 15.79",
+      "detail": "2026년 4분기 · 예상 EPS 15.78",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2983,7 +2983,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "JNJ",
       "name": "존슨앤드존슨",
-      "detail": "2026년 4분기 · 예상 EPS 2.92",
+      "detail": "2026년 4분기 · 예상 EPS 2.86",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3470,6 +3470,21 @@
       "source_url": "https://finance.yahoo.com/quote/018260.KS/"
     },
     {
+      "id": "2027-01-28|실적|smfg|스미토모 미쓰이 파이낸셜그룹 adr 실적 발표",
+      "date": "2027-01-28",
+      "title": "스미토모 미쓰이 파이낸셜그룹 ADR 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "SMFG",
+      "name": "스미토모 미쓰이 파이낸셜그룹 ADR",
+      "detail": "2026년 3분기 · 예상 EPS 0.40",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/SMFG/"
+    },
+    {
       "id": "2027-01-28|실적|086280|현대글로비스 실적 발표",
       "date": "2027-01-28",
       "title": "현대글로비스 실적 발표",
@@ -3618,21 +3633,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/066570.KS/"
-    },
-    {
-      "id": "2027-01-29|실적|smfg|스미토모 미쓰이 파이낸셜그룹 adr 실적 발표",
-      "date": "2027-01-29",
-      "title": "스미토모 미쓰이 파이낸셜그룹 ADR 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "SMFG",
-      "name": "스미토모 미쓰이 파이낸셜그룹 ADR",
-      "detail": "2026년 3분기 · 예상 EPS 0.40",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/SMFG/"
     },
     {
       "id": "2027-01-29|실적|086790|하나금융지주 실적 발표",
@@ -3793,7 +3793,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "UBS",
       "name": "UBS 그룹 AG",
-      "detail": "2026년 4분기 · 예상 EPS 0.74",
+      "detail": "2026년 4분기 · 예상 EPS 0.75",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -4205,6 +4205,21 @@
       "source_url": "https://finance.yahoo.com/quote/024110.KS/"
     },
     {
+      "id": "2027-02-04|실적|mufg|미쓰비시 ufj 파이낸셜 그룹 adr 실적 발표",
+      "date": "2027-02-04",
+      "title": "미쓰비시 UFJ 파이낸셜 그룹 ADR 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "MUFG",
+      "name": "미쓰비시 UFJ 파이낸셜 그룹 ADR",
+      "detail": "2026년 3분기 · 예상 EPS 0.30",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/MUFG/"
+    },
+    {
       "id": "2027-02-04|실적|029780|삼성카드 실적 발표",
       "date": "2027-02-04",
       "title": "삼성카드 실적 발표",
@@ -4348,7 +4363,7 @@
       "time_kst": "06:00 KST · 장 마감 후",
       "symbol": "AMZN",
       "name": "아마존닷컴",
-      "detail": "2026년 4분기 · 예상 EPS 2.40",
+      "detail": "2026년 4분기 · 예상 EPS 2.39",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -4383,21 +4398,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/035420.KS/"
-    },
-    {
-      "id": "2027-02-05|실적|mufg|미쓰비시 ufj 파이낸셜 그룹 adr 실적 발표",
-      "date": "2027-02-05",
-      "title": "미쓰비시 UFJ 파이낸셜 그룹 ADR 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "MUFG",
-      "name": "미쓰비시 UFJ 파이낸셜 그룹 ADR",
-      "detail": "2026년 3분기 · 예상 EPS 0.30",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/MUFG/"
     },
     {
       "id": "2027-02-05|실적|090430|아모레퍼시픽 실적 발표",
@@ -4473,6 +4473,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/KO/"
+    },
+    {
+      "id": "2027-02-09|실적|azn|아스트라제네카 실적 발표",
+      "date": "2027-02-09",
+      "title": "아스트라제네카 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "AZN",
+      "name": "아스트라제네카",
+      "detail": "2026년 4분기 · 예상 EPS 1.33",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/AZN/"
     },
     {
       "id": "2027-02-10|실적|gild|길리어드 사이언시스 실적 발표",
@@ -4595,21 +4610,6 @@
       "source_url": "https://finance.yahoo.com/quote/030200.KS/"
     },
     {
-      "id": "2027-02-10|실적|azn|아스트라제네카 실적 발표",
-      "date": "2027-02-10",
-      "title": "아스트라제네카 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "AZN",
-      "name": "아스트라제네카",
-      "detail": "2026년 4분기 · 예상 EPS 1.33",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/AZN/"
-    },
-    {
       "id": "2027-02-10|실적|amat|어플라이드 머티어리얼즈 실적 발표",
       "date": "2027-02-10",
       "title": "어플라이드 머티어리얼즈 실적 발표",
@@ -4653,6 +4653,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/293490.KQ/"
+    },
+    {
+      "id": "2027-02-10|실적|tte|토탈에너지스 실적 발표",
+      "date": "2027-02-10",
+      "title": "토탈에너지스 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "TTE",
+      "name": "토탈에너지스",
+      "detail": "2026년 4분기 · 예상 EPS 3.85",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/TTE/"
     },
     {
       "id": "2027-02-10|실적|145020|휴젤 실적 발표",
@@ -4708,7 +4723,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "DE",
       "name": "디어",
-      "detail": "2027년 1분기 · 예상 EPS 2.97",
+      "detail": "2027년 1분기 · 예상 EPS 2.94",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -4790,21 +4805,6 @@
       "source_url": "https://finance.yahoo.com/quote/035720.KS/"
     },
     {
-      "id": "2027-02-11|실적|tte|토탈에너지스 실적 발표",
-      "date": "2027-02-11",
-      "title": "토탈에너지스 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "TTE",
-      "name": "토탈에너지스",
-      "detail": "2026년 4분기 · 예상 EPS 3.85",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/TTE/"
-    },
-    {
       "id": "2027-02-11|실적|000880|한화 실적 발표",
       "date": "2027-02-11",
       "title": "한화 실적 발표",
@@ -4828,7 +4828,7 @@
       "time_kst": "장 마감 후",
       "symbol": "ANET",
       "name": "아리스타 네트웍스",
-      "detail": "예상 EPS 1.315",
+      "detail": "예상 EPS 1.3137",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -4910,23 +4910,8 @@
       "source_url": "https://finance.yahoo.com/quote/012450.KS/"
     },
     {
-      "id": "2027-02-15|실적|panw|팔로 알토 네트웍스 실적 발표",
+      "id": "2027-02-15|실적|bhp|bhp 그룹 adr 실적 발표",
       "date": "2027-02-15",
-      "title": "팔로 알토 네트웍스 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "PANW",
-      "name": "팔로 알토 네트웍스",
-      "detail": "예상 EPS 1.0415",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Finnhub",
-      "source_url": "https://finnhub.io/"
-    },
-    {
-      "id": "2027-02-16|실적|bhp|bhp 그룹 adr 실적 발표",
-      "date": "2027-02-16",
       "title": "BHP 그룹 ADR 실적 발표",
       "category": "실적",
       "market": "미국",
@@ -4938,6 +4923,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/BHP/"
+    },
+    {
+      "id": "2027-02-15|실적|panw|팔로 알토 네트웍스 실적 발표",
+      "date": "2027-02-15",
+      "title": "팔로 알토 네트웍스 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "PANW",
+      "name": "팔로 알토 네트웍스",
+      "detail": "예상 EPS 1.0448",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
     },
     {
       "id": "2027-02-16|실적|096530|씨젠 실적 발표",
@@ -4963,7 +4963,7 @@
       "time_kst": "시간 미정",
       "symbol": "ADI",
       "name": "애널로그 디바이시스",
-      "detail": "예상 EPS 3.8966",
+      "detail": "예상 EPS 3.8618",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -5023,7 +5023,7 @@
       "time_kst": "시간 미정",
       "symbol": "DE",
       "name": "디어",
-      "detail": "예상 EPS 3.3738",
+      "detail": "예상 EPS 3.075",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -5113,7 +5113,7 @@
       "time_kst": "장 마감 후",
       "symbol": "WMT",
       "name": "월마트",
-      "detail": "예상 EPS 0.7886",
+      "detail": "예상 EPS 0.7798",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -5188,7 +5188,7 @@
       "time_kst": "장 마감 후",
       "symbol": "CRM",
       "name": "세일즈포스",
-      "detail": "예상 EPS 3.58",
+      "detail": "예상 EPS 3.5805",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -5263,7 +5263,7 @@
       "time_kst": "장 마감 후",
       "symbol": "TJX",
       "name": "TJX 컴퍼니스",
-      "detail": "예상 EPS 1.4817",
+      "detail": "예상 EPS 1.4788",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -5285,6 +5285,21 @@
       "source_url": "https://finance.yahoo.com/quote/DELL/"
     },
     {
+      "id": "2027-02-27|실적|dell|델테크놀로지 실적 발표",
+      "date": "2027-02-27",
+      "title": "델테크놀로지 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "장 마감 후",
+      "symbol": "DELL",
+      "name": "델테크놀로지",
+      "detail": "예상 EPS 8.662",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
+    },
+    {
       "id": "2027-03-02|실적|avgo|브로드컴 실적 발표",
       "date": "2027-03-02",
       "title": "브로드컴 실적 발표",
@@ -5293,7 +5308,7 @@
       "time_kst": "시간 미정",
       "symbol": "AVGO",
       "name": "브로드컴",
-      "detail": "예상 EPS 4.1471",
+      "detail": "예상 EPS 4.1676",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -5308,7 +5323,7 @@
       "time_kst": "장 마감 후",
       "symbol": "CRWD",
       "name": "크라우드 스트라이크 홀딩스",
-      "detail": "예상 EPS 0.3639",
+      "detail": "예상 EPS 0.3674",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -5413,6 +5428,6 @@
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
     "Yahoo Finance": "ok:290",
-    "Finnhub": "ok:11"
+    "Finnhub": "ok:12"
   }
 }
