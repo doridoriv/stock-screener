@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-03 08:03 KST",
+  "collected_at": "2026-12-03 22:46 KST",
   "range_start": "2025-12-03",
   "range_end": "2027-12-03",
   "events": [
@@ -2440,29 +2440,29 @@
       "title": "로열 뱅크 오브 캐나다 실적 발표",
       "category": "실적",
       "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
+      "time_kst": "시간 미정",
       "symbol": "RY",
       "name": "로열 뱅크 오브 캐나다",
-      "detail": "2026년 4분기 · 예상 EPS 4.15",
+      "detail": "예상 EPS 4.15",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/RY/"
     },
     {
-      "id": "2026-12-03|실적|td|토론토 도미니언 은행 실적 발표",
+      "id": "2026-12-03|실적|crm|세일즈포스 실적 발표",
       "date": "2026-12-03",
-      "title": "토론토 도미니언 은행 실적 발표",
+      "title": "세일즈포스 실적 발표",
       "category": "실적",
       "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "TD",
-      "name": "토론토 도미니언 은행",
-      "detail": "2026년 4분기 · 예상 EPS 2.49",
+      "time_kst": "시간 미정",
+      "symbol": "CRM",
+      "name": "세일즈포스",
+      "detail": "예상 EPS 3.45",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/TD/"
+      "source_url": "https://finance.yahoo.com/quote/CRM/"
     },
     {
       "id": "2026-12-04|고용|미국 고용보고서",
@@ -2533,7 +2533,7 @@
       "time_kst": "06:00 KST · 장 마감 후",
       "symbol": "COST",
       "name": "코스트코 홀세일",
-      "detail": "2027년 1분기 · 예상 EPS 4.92",
+      "detail": "2027년 1분기 · 예상 EPS 4.93",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2668,7 +2668,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "C",
       "name": "씨티그룹",
-      "detail": "2026년 4분기 · 예상 EPS 2.30",
+      "detail": "2026년 4분기 · 예상 EPS 2.29",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2923,7 +2923,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "JNJ",
       "name": "존슨앤드존슨",
-      "detail": "2026년 4분기 · 예상 EPS 2.86",
+      "detail": "2026년 4분기 · 예상 EPS 2.81",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3943,7 +3943,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "COP",
       "name": "코노코필립스",
-      "detail": "2026년 4분기 · 예상 EPS 3.62",
+      "detail": "2026년 4분기 · 예상 EPS 3.59",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -5120,6 +5120,21 @@
       "source_url": "https://finnhub.io/"
     },
     {
+      "id": "2027-02-25|실적|crm|세일즈포스 실적 발표",
+      "date": "2027-02-25",
+      "title": "세일즈포스 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "06:00 KST · 장 마감 후",
+      "symbol": "CRM",
+      "name": "세일즈포스",
+      "detail": "2027년 4분기 · 예상 EPS 3.44",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/CRM/"
+    },
+    {
       "id": "2027-02-25|실적|nvda|엔비디아 실적 발표",
       "date": "2027-02-25",
       "title": "엔비디아 실적 발표",
@@ -5352,7 +5367,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:287",
+    "Yahoo Finance": "ok:288",
     "Finnhub": "ok:11"
   }
 }
