@@ -2,841 +2,841 @@
   "AAPL": {
     "rank": 1,
     "name": "애플",
-    "market_cap": 5040487326700.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 5026245788340.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "NVDA": {
     "rank": 2,
     "name": "엔비디아",
-    "market_cap": 3628737000000.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 3345321000000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "MSFT": {
     "rank": 3,
     "name": "마이크로소프트",
-    "market_cap": 3468849737185.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 3341787548400.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "AMZN": {
     "rank": 4,
     "name": "아마존닷컴",
-    "market_cap": 2798223930827.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 2752159961643.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "GOOGL": {
     "rank": 5,
     "name": "알파벳 Class A",
-    "market_cap": 1958832650000.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 1916393850000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "TSM": {
     "rank": 6,
     "name": "TSMC ADR",
-    "market_cap": 1950373169394.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 1858883785780.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "SPCX": {
     "rank": 7,
     "name": "스페이스X",
-    "market_cap": 1884236778987.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "TSLA": {
-    "rank": 8,
-    "name": "테슬라",
-    "market_cap": 1678973465143.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "AVGO": {
-    "rank": 9,
-    "name": "브로드컴",
-    "market_cap": 1642510563949.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "META": {
-    "rank": 10,
-    "name": "메타",
-    "market_cap": 1629156650252.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 1792836220225.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "ANT": {
-    "rank": 11,
+    "rank": 8,
     "name": "앤트로픽",
-    "market_cap": 1617898380845.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 1684196926524.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "META": {
+    "rank": 9,
+    "name": "메타",
+    "market_cap": 1624457484443.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "TSLA": {
+    "rank": 10,
+    "name": "테슬라",
+    "market_cap": 1623200050525.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "GOOG": {
-    "rank": 12,
+    "rank": 11,
     "name": "알파벳 Class C",
-    "market_cap": 1605301460000.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 1571883250000.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "AVGO": {
+    "rank": 12,
+    "name": "브로드컴",
+    "market_cap": 1514099920581.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "LLY": {
     "rank": 13,
     "name": "일라이 릴리",
-    "market_cap": 1308529300869.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "SKHY": {
-    "rank": 14,
-    "name": "SK하이닉스 ADR",
-    "market_cap": 998549924103.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 1339686776296.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "WMT": {
-    "rank": 15,
+    "rank": 14,
     "name": "월마트",
-    "market_cap": 998043945944.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 1003745244270.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "SKHY": {
+    "rank": 15,
+    "name": "SK하이닉스 ADR",
+    "market_cap": 940949479827.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "MU": {
     "rank": 16,
     "name": "마이크론 테크놀로지",
-    "market_cap": 974919105624.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 931341720296.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "JPM": {
     "rank": 17,
     "name": "제이피모간체이스",
-    "market_cap": 852211647533.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "AMD": {
-    "rank": 18,
-    "name": "AMD(어드밴스드 마이크로 디바이시스)",
-    "market_cap": 804347990508.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 844085482436.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "V": {
-    "rank": 19,
+    "rank": 18,
     "name": "비자",
-    "market_cap": 797998462711.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 799185270547.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "AMD": {
+    "rank": 19,
+    "name": "AMD(어드밴스드 마이크로 디바이시스)",
+    "market_cap": 739908962416.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "XOM": {
     "rank": 20,
     "name": "엑슨모빌 홀딩스",
-    "market_cap": 658264125788.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 662057802661.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "JNJ": {
     "rank": 21,
     "name": "존슨앤드존슨",
-    "market_cap": 636444688125.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 645857271265.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "MA": {
     "rank": 22,
     "name": "마스터카드",
-    "market_cap": 580926368099.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "ASML": {
-    "rank": 23,
-    "name": "ASML 홀딩 ADR",
-    "market_cap": 527336157606.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 581997914719.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "ABBV": {
-    "rank": 24,
+    "rank": 23,
     "name": "애브비",
-    "market_cap": 504831216994.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 511813301402.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "ASML": {
+    "rank": 24,
+    "name": "ASML 홀딩 ADR",
+    "market_cap": 510042466978.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "COST": {
     "rank": 25,
     "name": "코스트코 홀세일",
-    "market_cap": 485341850786.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "PLTR": {
-    "rank": 26,
-    "name": "팔란티어 테크놀로지스",
-    "market_cap": 437974355849.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 489675655819.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "CSCO": {
-    "rank": 27,
+    "rank": 26,
     "name": "시스코 시스템즈",
-    "market_cap": 429963398947.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 431540378221.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "PLTR": {
+    "rank": 27,
+    "name": "팔란티어 테크놀로지스",
+    "market_cap": 428697790574.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "CVX": {
     "rank": 28,
     "name": "셰브론",
-    "market_cap": 417317986588.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 417278678155.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "KO": {
     "rank": 29,
     "name": "코카콜라",
-    "market_cap": 408035436475.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 411778091506.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "PG": {
     "rank": 30,
     "name": "P&G(프록터 & 갬블)",
-    "market_cap": 405959717496.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 407651699191.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "PANW": {
     "rank": 31,
     "name": "팔로 알토 네트웍스",
-    "market_cap": 379228110000.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "HD": {
-    "rank": 32,
-    "name": "홈디포",
-    "market_cap": 354107826893.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 383086810000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "MRK": {
-    "rank": 33,
+    "rank": 32,
     "name": "머크 앤 코",
-    "market_cap": 351913821962.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 356375916657.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "HD": {
+    "rank": 33,
+    "name": "홈디포",
+    "market_cap": 356023703207.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "GE": {
     "rank": 34,
     "name": "GE 에어로스페이스",
-    "market_cap": 350864311256.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "INTC": {
-    "rank": 35,
-    "name": "인텔",
-    "market_cap": 335163900000.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "ORCL": {
-    "rank": 36,
-    "name": "오라클",
-    "market_cap": 334908748522.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "BAC": {
-    "rank": 37,
-    "name": "뱅크오브아메리카",
-    "market_cap": 327690925695.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 348053594031.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "UNH": {
-    "rank": 38,
+    "rank": 35,
     "name": "유나이티드헬스 그룹",
-    "market_cap": 325229327115.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 324503548800.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "BAC": {
+    "rank": 36,
+    "name": "뱅크오브아메리카",
+    "market_cap": 322929781481.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "INTC": {
+    "rank": 37,
+    "name": "인텔",
+    "market_cap": 310980650000.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "ORCL": {
+    "rank": 38,
+    "name": "오라클",
+    "market_cap": 303280723892.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "PM": {
     "rank": 39,
     "name": "필립 모리스 인터내셔널",
-    "market_cap": 293105191033.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 297110936000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "NVS": {
     "rank": 40,
     "name": "노바티스 ADR",
-    "market_cap": 291093551152.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 295399612897.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "AZN": {
     "rank": 41,
     "name": "아스트라제네카",
-    "market_cap": 288918213292.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 293354279701.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "HSBC": {
     "rank": 42,
     "name": "HSBC 홀딩스 ADR",
-    "market_cap": 286682433467.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "CRWD": {
-    "rank": 43,
-    "name": "크라우드 스트라이크 홀딩스",
-    "market_cap": 279930627034.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 283987860645.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "RTX": {
-    "rank": 44,
+    "rank": 43,
     "name": "RTX",
-    "market_cap": 277296538209.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 278335607430.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "SHEL": {
-    "rank": 45,
+    "rank": 44,
     "name": "쉘 ADR",
-    "market_cap": 276358442541.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 276656700810.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "AMAT": {
-    "rank": 46,
-    "name": "어플라이드 머티어리얼즈",
-    "market_cap": 273061008187.00003,
-    "market_cap_as_of": "2026-12-03",
+  "CRWD": {
+    "rank": 45,
+    "name": "크라우드 스트라이크 홀딩스",
+    "market_cap": 275488756029.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "CAT": {
-    "rank": 47,
+    "rank": 46,
     "name": "캐터필러",
-    "market_cap": 272776463063.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 268351527401.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "MS": {
-    "rank": 48,
+    "rank": 47,
     "name": "모간스탠리",
-    "market_cap": 271547610666.00003,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 265561152664.00003,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "TXN": {
+  "AMGN": {
+    "rank": 48,
+    "name": "암젠",
+    "market_cap": 262531391671.99997,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "TMO": {
     "rank": 49,
-    "name": "텍사스 인스트루먼트",
-    "market_cap": 269224148203.00003,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "LRCX": {
-    "rank": 50,
-    "name": "램 리서치",
-    "market_cap": 263500130739.99997,
-    "market_cap_as_of": "2026-12-03",
+    "name": "써모 피셔 사이언티픽",
+    "market_cap": 261554561539.00003,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "RY": {
-    "rank": 51,
+    "rank": 50,
     "name": "로열 뱅크 오브 캐나다",
-    "market_cap": 259987400625.00003,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 260791037000.00003,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "TXN": {
+    "rank": 51,
+    "name": "텍사스 인스트루먼트",
+    "market_cap": 257856845471.99997,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "IBM": {
     "rank": 52,
     "name": "IBM",
-    "market_cap": 259596331508.99997,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 255759141041.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "AMGN": {
+  "AMAT": {
     "rank": 53,
-    "name": "암젠",
-    "market_cap": 258296054705.00003,
-    "market_cap_as_of": "2026-12-03",
+    "name": "어플라이드 머티어리얼즈",
+    "market_cap": 255220937669.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "TMO": {
+  "TM": {
     "rank": 54,
-    "name": "써모 피셔 사이언티픽",
-    "market_cap": 257326975485.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "토요타자동차 ADR",
+    "market_cap": 254865968322.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "ANET": {
     "rank": 55,
     "name": "아리스타 네트웍스",
-    "market_cap": 254133379685.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 247690027777.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "TM": {
+  "LRCX": {
     "rank": 56,
-    "name": "토요타자동차 ADR",
-    "market_cap": 248858631254.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "램 리서치",
+    "market_cap": 245462101500.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "NFLX": {
+  "LIN": {
     "rank": 57,
-    "name": "넷플릭스",
-    "market_cap": 245476162481.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "린드",
+    "market_cap": 242818592389.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "WFC": {
     "rank": 58,
     "name": "웰스파고",
-    "market_cap": 243329986696.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 241919117047.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "NFLX": {
+    "rank": 59,
+    "name": "넷플릭스",
+    "market_cap": 238084775856.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "GS": {
-    "rank": 59,
-    "name": "골드만삭스",
-    "market_cap": 243026326598.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "LIN": {
     "rank": 60,
-    "name": "린드",
-    "market_cap": 242460507041.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "DELL": {
-    "rank": 61,
-    "name": "델테크놀로지",
-    "market_cap": 239180040295.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "골드만삭스",
+    "market_cap": 236372140769.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "SAP": {
-    "rank": 62,
+    "rank": 61,
     "name": "SAP ADR",
-    "market_cap": 233380095710.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 235988597275.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "MUFG": {
-    "rank": 63,
+    "rank": 62,
     "name": "미쓰비시 UFJ 파이낸셜 그룹 ADR",
-    "market_cap": 230918862951.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 229907047096.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "GEV": {
-    "rank": 64,
-    "name": "GE 버노바",
-    "market_cap": 222696636562.0,
-    "market_cap_as_of": "2026-12-03",
+  "DELL": {
+    "rank": 63,
+    "name": "델테크놀로지",
+    "market_cap": 225821614418.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "DIS": {
-    "rank": 65,
+    "rank": 64,
     "name": "월트 디즈니",
-    "market_cap": 221958455357.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 222095097730.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "GILD": {
+    "rank": 65,
+    "name": "길리어드 사이언시스",
+    "market_cap": 216960030361.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "BABA": {
     "rank": 66,
     "name": "알리바바 그룹 홀딩 ADR",
-    "market_cap": 217080623377.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 212403662892.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "GILD": {
+  "GEV": {
     "rank": 67,
-    "name": "길리어드 사이언시스",
-    "market_cap": 213090173885.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "GE 버노바",
+    "market_cap": 207816491911.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "AXP": {
     "rank": 68,
     "name": "아메리칸 익스프레스",
-    "market_cap": 209923014755.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 207227395643.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "APH": {
+  "MCD": {
     "rank": 69,
-    "name": "암페놀",
-    "market_cap": 202676958311.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "맥도날드",
+    "market_cap": 200894569532.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "KLAC": {
+  "VZ": {
     "rank": 70,
-    "name": "KLA",
-    "market_cap": 201034074096.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "버라이존",
+    "market_cap": 200805789379.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "TTE": {
     "rank": 71,
     "name": "토탈에너지스",
-    "market_cap": 199508063072.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 199462429938.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "MCD": {
+  "APH": {
     "rank": 72,
-    "name": "맥도날드",
-    "market_cap": 198325513064.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "암페놀",
+    "market_cap": 195886490044.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "VZ": {
+  "BHP": {
     "rank": 73,
-    "name": "버라이존",
-    "market_cap": 196578299076.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "BHP 그룹 ADR",
+    "market_cap": 193558880780.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "C": {
     "rank": 74,
     "name": "씨티그룹",
-    "market_cap": 194684624000.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 192979768000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "BHP": {
+  "KLAC": {
     "rank": 75,
-    "name": "BHP 그룹 ADR",
-    "market_cap": 192694778634.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "ARM": {
-    "rank": 76,
-    "name": "암 홀딩스 ADR",
-    "market_cap": 192204100000.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "KLA",
+    "market_cap": 189776478658.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "PEP": {
-    "rank": 77,
+    "rank": 76,
     "name": "펩시코",
-    "market_cap": 190116009745.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 188289936682.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "WELL": {
+    "rank": 77,
+    "name": "웰타워",
+    "market_cap": 186417602287.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "BLK": {
     "rank": 78,
     "name": "블랙록",
-    "market_cap": 187689473909.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "TD": {
-    "rank": 79,
-    "name": "토론토 도미니언 은행",
-    "market_cap": 184992420092.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "WELL": {
-    "rank": 80,
-    "name": "웰타워",
-    "market_cap": 183945337049.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 185476139356.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "NEE": {
-    "rank": 81,
+    "rank": 79,
     "name": "넥스트에라 에너지",
     "market_cap": 183388440925.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "TD": {
+    "rank": 80,
+    "name": "토론토 도미니언 은행",
+    "market_cap": 182788552000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "SHOP": {
-    "rank": 82,
+    "rank": 81,
     "name": "쇼피파이",
-    "market_cap": 181296681931.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "QCOM": {
-    "rank": 83,
-    "name": "퀄컴",
-    "market_cap": 180862100000.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 182261573440.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "DE": {
-    "rank": 84,
+    "rank": 82,
     "name": "디어",
-    "market_cap": 179513903055.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "UNP": {
-    "rank": 85,
-    "name": "유니온 퍼시픽",
-    "market_cap": 179439855615.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "TMUS": {
-    "rank": 86,
-    "name": "T-모바일 US",
-    "market_cap": 178720468179.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 180692166106.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "ABT": {
-    "rank": 87,
+    "rank": 83,
     "name": "애보트 래보라토리",
-    "market_cap": 176848556878.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 179792857600.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "UNP": {
+    "rank": 84,
+    "name": "유니온 퍼시픽",
+    "market_cap": 179606245732.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "TMUS": {
+    "rank": 85,
+    "name": "T-모바일 US",
+    "market_cap": 178137868265.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "QCOM": {
+    "rank": 86,
+    "name": "퀄컴",
+    "market_cap": 173307900000.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "ARM": {
+    "rank": 87,
+    "name": "암 홀딩스 ADR",
+    "market_cap": 172687300000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "ADI": {
     "rank": 88,
     "name": "애널로그 디바이시스",
-    "market_cap": 176606472753.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "SAN": {
-    "rank": 89,
-    "name": "방코 산탄데르 ADR",
-    "market_cap": 166696440000.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "COP": {
-    "rank": 90,
-    "name": "코노코필립스",
-    "market_cap": 162582893688.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 168980185427.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "PFE": {
-    "rank": 91,
+    "rank": 89,
     "name": "화이자",
-    "market_cap": 161419857719.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 164497778734.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "SAN": {
+    "rank": 90,
+    "name": "방코 산탄데르 ADR",
+    "market_cap": 164118660000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "DHR": {
-    "rank": 92,
+    "rank": 91,
     "name": "다나허",
-    "market_cap": 160672367530.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 163641267569.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "COP": {
+    "rank": 92,
+    "name": "코노코필립스",
+    "market_cap": 162370073378.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "SCHW": {
     "rank": 93,
     "name": "찰스 슈왑",
-    "market_cap": 156255477534.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 155150832602.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "T": {
     "rank": 94,
     "name": "AT&T",
-    "market_cap": 154197876881.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 154265241616.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "SONY": {
     "rank": 95,
     "name": "소니 그룹 ADR",
-    "market_cap": 153790282723.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "CRM": {
-    "rank": 96,
-    "name": "세일즈포스",
-    "market_cap": 150510240000.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 152917135773.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "TJX": {
-    "rank": 97,
+    "rank": 96,
     "name": "TJX 컴퍼니스",
-    "market_cap": 150477506182.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "SMFG": {
-    "rank": 98,
-    "name": "스미토모 미쓰이 파이낸셜그룹 ADR",
-    "market_cap": 148733220266.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "BX": {
-    "rank": 99,
-    "name": "블랙스톤",
-    "market_cap": 148214636822.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 151899892265.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "ACN": {
-    "rank": 100,
+    "rank": 97,
     "name": "액센추어",
-    "market_cap": 147507147508.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 151600958209.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "UBS": {
-    "rank": 101,
-    "name": "UBS 그룹 AG",
-    "market_cap": 146550668882.0,
-    "market_cap_as_of": "2026-12-03",
+  "CRM": {
+    "rank": 98,
+    "name": "세일즈포스",
+    "market_cap": 148329290000.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "ISRG": {
-    "rank": 102,
-    "name": "인튜이티브 서지컬",
-    "market_cap": 145243717842.0,
-    "market_cap_as_of": "2026-12-03",
+  "SMFG": {
+    "rank": 99,
+    "name": "스미토모 미쓰이 파이낸셜그룹 ADR",
+    "market_cap": 147725286541.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "HDB": {
-    "rank": 103,
+    "rank": 100,
     "name": "HDFC 뱅크 ADR",
-    "market_cap": 143904720361.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 147300398425.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "CB": {
-    "rank": 104,
-    "name": "처브",
-    "market_cap": 142847958729.0,
-    "market_cap_as_of": "2026-12-03",
+  "ISRG": {
+    "rank": 101,
+    "name": "인튜이티브 서지컬",
+    "market_cap": 146155390820.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "BX": {
+    "rank": 102,
+    "name": "블랙스톤",
+    "market_cap": 145621926125.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "UBS": {
+    "rank": 103,
+    "name": "UBS 그룹 AG",
+    "market_cap": 145501771230.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "LMT": {
-    "rank": 105,
+    "rank": 104,
     "name": "록히드 마틴",
-    "market_cap": 142825548819.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 144865319790.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "MRVL": {
-    "rank": 106,
-    "name": "마벨 테크놀로지 그룹",
-    "market_cap": 141785390000.0,
-    "market_cap_as_of": "2026-12-03",
+  "CB": {
+    "rank": 105,
+    "name": "처브",
+    "market_cap": 144154669668.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "UL": {
-    "rank": 107,
+    "rank": 106,
     "name": "유니레버 ADR",
-    "market_cap": 141776459077.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 143736899401.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "VRTX": {
+    "rank": 107,
+    "name": "버텍스 파마슈티컬",
+    "market_cap": 138771310487.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "NVO": {
     "rank": 108,
     "name": "노보 노디스크 ADR",
-    "market_cap": 138901321556.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 137732118513.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "ETN": {
+  "NET": {
     "rank": 109,
-    "name": "이튼",
-    "market_cap": 138309885000.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "클라우드플레어",
+    "market_cap": 137626209843.0,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
-  "BA": {
+  "SPGI": {
     "rank": 110,
-    "name": "보잉",
-    "market_cap": 137545536086.0,
-    "market_cap_as_of": "2026-12-03",
+    "name": "S&P 글로벌",
+    "market_cap": 136009483999.99998,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "BUD": {
     "rank": 111,
     "name": "안호이저부시 인베브 ADR",
-    "market_cap": 135634605430.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "VRTX": {
-    "rank": 112,
-    "name": "버텍스 파마슈티컬",
-    "market_cap": 135072195824.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "NET": {
-    "rank": 113,
-    "name": "클라우드플레어",
-    "market_cap": 133913266080.99998,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "SPGI": {
-    "rank": 114,
-    "name": "S&P 글로벌",
-    "market_cap": 133664193000.00002,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "LOW": {
-    "rank": 115,
-    "name": "로우스 컴퍼니",
-    "market_cap": 133574287841.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "STX": {
-    "rank": 116,
-    "name": "씨게이트",
-    "market_cap": 133533401494.0,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "UBER": {
-    "rank": 117,
-    "name": "우버",
-    "market_cap": 133417619894.00002,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "APP": {
-    "rank": 118,
-    "name": "앱러빈",
-    "market_cap": 132803824515.99998,
-    "market_cap_as_of": "2026-12-03",
-    "market_cap_source": "Naver exchange listing (USD)"
-  },
-  "PGR": {
-    "rank": 119,
-    "name": "프로그레시브",
-    "market_cap": 131929349000.0,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 135012269744.00002,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   },
   "IBN": {
-    "rank": 120,
+    "rank": 112,
     "name": "ICICI 뱅크 ADR",
-    "market_cap": 131726805152.99998,
-    "market_cap_as_of": "2026-12-03",
+    "market_cap": 134458302839.99998,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "LOW": {
+    "rank": 113,
+    "name": "로우스 컴퍼니",
+    "market_cap": 134387807318.99998,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "BA": {
+    "rank": 114,
+    "name": "보잉",
+    "market_cap": 134312340331.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "MRVL": {
+    "rank": 115,
+    "name": "마벨 테크놀로지 그룹",
+    "market_cap": 133407362000.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "ETN": {
+    "rank": 116,
+    "name": "이튼",
+    "market_cap": 133170030000.0,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "BMY": {
+    "rank": 117,
+    "name": "브리스톨-마이어스 스큅",
+    "market_cap": 132620288714.99998,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "PGR": {
+    "rank": 118,
+    "name": "프로그레시브",
+    "market_cap": 132385731999.99998,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "MO": {
+    "rank": 119,
+    "name": "알트리아그룹",
+    "market_cap": 131877278620.99998,
+    "market_cap_as_of": "2026-12-04",
+    "market_cap_source": "Naver exchange listing (USD)"
+  },
+  "UBER": {
+    "rank": 120,
+    "name": "우버",
+    "market_cap": 131824939398.99998,
+    "market_cap_as_of": "2026-12-04",
     "market_cap_source": "Naver exchange listing (USD)"
   }
 }
