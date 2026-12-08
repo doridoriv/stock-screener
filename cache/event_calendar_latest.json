@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-05 18:32 KST",
-  "range_start": "2025-12-05",
-  "range_end": "2027-12-05",
+  "collected_at": "2026-12-08 09:45 KST",
+  "range_start": "2025-12-08",
+  "range_end": "2027-12-08",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -633,36 +633,6 @@
       "status": "확정",
       "source": "U.S. Bureau of Economic Analysis",
       "source_url": "https://www.bea.gov/news/schedule/full"
-    },
-    {
-      "id": "2026-11-05|실적|sony|소니 그룹 adr 실적 발표",
-      "date": "2026-11-05",
-      "title": "소니 그룹 ADR 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "SONY",
-      "name": "소니 그룹 ADR",
-      "detail": "예상 EPS 0.38",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/SONY/"
-    },
-    {
-      "id": "2026-11-05|실적|cop|코노코필립스 실적 발표",
-      "date": "2026-11-05",
-      "title": "코노코필립스 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "COP",
-      "name": "코노코필립스",
-      "detail": "예상 EPS 3.05",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/COP/"
     },
     {
       "id": "2026-11-06|고용|미국 고용보고서",
@@ -1413,6 +1383,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/095340.KQ/"
+    },
+    {
+      "id": "2026-11-16|실적|175330|jb금융지주 실적 발표",
+      "date": "2026-11-16",
+      "title": "JB금융지주 실적 발표",
+      "category": "실적",
+      "market": "코스피",
+      "time_kst": "시간 미정",
+      "symbol": "175330",
+      "name": "JB금융지주",
+      "detail": "예상 EPS 1,181",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/175330.KS/"
     },
     {
       "id": "2026-11-16|실적|030200|kt 실적 발표",
@@ -3560,21 +3545,6 @@
       "source_url": "https://finance.yahoo.com/quote/CAT/"
     },
     {
-      "id": "2027-02-02|실적|pep|펩시코 실적 발표",
-      "date": "2027-02-02",
-      "title": "펩시코 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "PEP",
-      "name": "펩시코",
-      "detail": "2026년 4분기 · 예상 EPS 2.24",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/PEP/"
-    },
-    {
       "id": "2027-02-02|실적|pfe|화이자 실적 발표",
       "date": "2027-02-02",
       "title": "화이자 실적 발표",
@@ -3793,7 +3763,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "LIN",
       "name": "린드",
-      "detail": "2026년 4분기 · 예상 EPS 4.67",
+      "detail": "2026년 4분기 · 예상 EPS 2.70",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -4108,7 +4078,7 @@
       "time_kst": "시간 미정",
       "symbol": "247540",
       "name": "에코프로비엠",
-      "detail": "2026년 4분기 · 예상 EPS -58.87",
+      "detail": "2026년 4분기 · 예상 EPS -97.06",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -4400,6 +4370,21 @@
       "source_url": "https://finance.yahoo.com/quote/SHOP/"
     },
     {
+      "id": "2027-02-10|실적|pep|펩시코 실적 발표",
+      "date": "2027-02-10",
+      "title": "펩시코 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "22:30 KST · 장 시작 전",
+      "symbol": "PEP",
+      "name": "펩시코",
+      "detail": "2026년 4분기 · 예상 EPS 2.24",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/PEP/"
+    },
+    {
       "id": "2027-02-10|실적|078930|gs 실적 발표",
       "date": "2027-02-10",
       "title": "GS 실적 발표",
@@ -4483,7 +4468,7 @@
       "time_kst": "시간 미정",
       "symbol": "TTE",
       "name": "토탈에너지스",
-      "detail": "2026년 4분기 · 예상 EPS 3.90",
+      "detail": "2026년 4분기 · 예상 EPS 4.03",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -5165,6 +5150,21 @@
       "source_url": "https://finnhub.io/"
     },
     {
+      "id": "2027-03-08|실적|orcl|오라클 실적 발표",
+      "date": "2027-03-08",
+      "title": "오라클 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "ORCL",
+      "name": "오라클",
+      "detail": "예상 EPS 2.0664",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
+    },
+    {
       "id": "2027-03-18|금리|fomc 금리결정·경제전망",
       "date": "2027-03-18",
       "title": "FOMC 금리결정·경제전망",
@@ -5262,7 +5262,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:282",
-    "Finnhub": "ok:10"
+    "Yahoo Finance": "ok:281",
+    "Finnhub": "ok:11"
   }
 }
