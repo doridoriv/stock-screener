@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-09 07:42 KST",
+  "collected_at": "2026-12-09 22:22 KST",
   "range_start": "2025-12-09",
   "range_end": "2027-12-09",
   "events": [
@@ -978,6 +978,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/MUFG/"
+    },
+    {
+      "id": "2026-11-13|실적|smfg|스미토모 미쓰이 파이낸셜그룹 adr 실적 발표",
+      "date": "2026-11-13",
+      "title": "스미토모 미쓰이 파이낸셜그룹 ADR 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "SMFG",
+      "name": "스미토모 미쓰이 파이낸셜그룹 ADR",
+      "detail": "예상 EPS 0.24",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/SMFG/"
     },
     {
       "id": "2026-11-13|실적|csco|시스코 시스템즈 실적 발표",
@@ -2300,6 +2315,21 @@
       "source_url": "https://finance.yahoo.com/quote/RY/"
     },
     {
+      "id": "2026-12-03|실적|crm|세일즈포스 실적 발표",
+      "date": "2026-12-03",
+      "title": "세일즈포스 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "CRM",
+      "name": "세일즈포스",
+      "detail": "예상 EPS 3.45",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/CRM/"
+    },
+    {
       "id": "2026-12-03|실적|td|토론토 도미니언 은행 실적 발표",
       "date": "2026-12-03",
       "title": "토론토 도미니언 은행 실적 발표",
@@ -2840,21 +2870,6 @@
       "source_url": "https://finance.yahoo.com/quote/ASML/"
     },
     {
-      "id": "2027-01-27|실적|t|at&t 실적 발표",
-      "date": "2027-01-27",
-      "title": "AT&T 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "T",
-      "name": "AT&T",
-      "detail": "2026년 4분기 · 예상 EPS 0.54",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/T/"
-    },
-    {
       "id": "2027-01-27|실적|gev|ge 버노바 실적 발표",
       "date": "2027-01-27",
       "title": "GE 버노바 실적 발표",
@@ -3275,6 +3290,21 @@
       "source_url": "https://finance.yahoo.com/quote/018260.KS/"
     },
     {
+      "id": "2027-01-28|실적|smfg|스미토모 미쓰이 파이낸셜그룹 adr 실적 발표",
+      "date": "2027-01-28",
+      "title": "스미토모 미쓰이 파이낸셜그룹 ADR 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "SMFG",
+      "name": "스미토모 미쓰이 파이낸셜그룹 ADR",
+      "detail": "2026년 3분기 · 예상 EPS 0.40",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/SMFG/"
+    },
+    {
       "id": "2027-01-28|실적|086280|현대글로비스 실적 발표",
       "date": "2027-01-28",
       "title": "현대글로비스 실적 발표",
@@ -3333,21 +3363,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/KLAC/"
-    },
-    {
-      "id": "2027-01-29|실적|aapl|애플 실적 발표",
-      "date": "2027-01-29",
-      "title": "애플 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "06:00 KST · 장 마감 후",
-      "symbol": "AAPL",
-      "name": "애플",
-      "detail": "2027년 1분기 · 예상 EPS 2.92",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/AAPL/"
     },
     {
       "id": "2027-01-29|실적|intc|인텔 실적 발표",
@@ -3558,6 +3573,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/AMGN/"
+    },
+    {
+      "id": "2027-02-03|실적|ubs|ubs 그룹 ag 실적 발표",
+      "date": "2027-02-03",
+      "title": "UBS 그룹 AG 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "22:30 KST · 장 시작 전",
+      "symbol": "UBS",
+      "name": "UBS 그룹 AG",
+      "detail": "2026년 4분기 · 예상 EPS 0.77",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/UBS/"
     },
     {
       "id": "2027-02-03|실적|nvs|노바티스 adr 실적 발표",
@@ -4520,21 +4550,6 @@
       "source_url": "https://finance.yahoo.com/quote/MCD/"
     },
     {
-      "id": "2027-02-11|실적|ul|유니레버 adr 실적 발표",
-      "date": "2027-02-11",
-      "title": "유니레버 ADR 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "UL",
-      "name": "유니레버 ADR",
-      "detail": "실적 발표 예정",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/UL/"
-    },
-    {
       "id": "2027-02-11|실적|009540|hd한국조선해양 실적 발표",
       "date": "2027-02-11",
       "title": "HD한국조선해양 실적 발표",
@@ -4910,6 +4925,21 @@
       "source_url": "https://finance.yahoo.com/quote/TJX/"
     },
     {
+      "id": "2027-02-24|실적|crm|세일즈포스 실적 발표",
+      "date": "2027-02-24",
+      "title": "세일즈포스 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "장 마감 후",
+      "symbol": "CRM",
+      "name": "세일즈포스",
+      "detail": "예상 EPS 3.5805",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
+    },
+    {
       "id": "2027-02-24|실적|nvda|엔비디아 실적 발표",
       "date": "2027-02-24",
       "title": "엔비디아 실적 발표",
@@ -4923,6 +4953,21 @@
       "status": "예상",
       "source": "Finnhub",
       "source_url": "https://finnhub.io/"
+    },
+    {
+      "id": "2027-02-25|실적|crm|세일즈포스 실적 발표",
+      "date": "2027-02-25",
+      "title": "세일즈포스 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "06:00 KST · 장 마감 후",
+      "symbol": "CRM",
+      "name": "세일즈포스",
+      "detail": "2027년 4분기 · 예상 EPS 3.43",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/CRM/"
     },
     {
       "id": "2027-02-25|실적|nvda|엔비디아 실적 발표",
@@ -5217,7 +5262,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:279",
-    "Finnhub": "ok:9"
+    "Yahoo Finance": "ok:281",
+    "Finnhub": "ok:10"
   }
 }
