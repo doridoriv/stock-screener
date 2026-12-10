@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-09 22:22 KST",
-  "range_start": "2025-12-09",
-  "range_end": "2027-12-09",
+  "collected_at": "2026-12-10 10:40 KST",
+  "range_start": "2025-12-10",
+  "range_end": "2027-12-10",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -648,21 +648,6 @@
       "status": "확정",
       "source": "U.S. Bureau of Labor Statistics",
       "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm"
-    },
-    {
-      "id": "2026-11-09|실적|440110|파두 실적 발표",
-      "date": "2026-11-09",
-      "title": "파두 실적 발표",
-      "category": "실적",
-      "market": "코스닥",
-      "time_kst": "시간 미정",
-      "symbol": "440110",
-      "name": "파두",
-      "detail": "예상 EPS 293",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/440110.KQ/"
     },
     {
       "id": "2026-11-10|물가|미국 소비자물가지수(cpi)",
@@ -2375,21 +2360,6 @@
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
-      "id": "2026-12-10|실적|avgo|브로드컴 실적 발표",
-      "date": "2026-12-10",
-      "title": "브로드컴 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "06:00 KST · 장 마감 후",
-      "symbol": "AVGO",
-      "name": "브로드컴",
-      "detail": "2026년 4분기 · 예상 EPS 3.83",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/AVGO/"
-    },
-    {
       "id": "2026-12-10|물가|미국 소비자물가지수(cpi)",
       "date": "2026-12-10",
       "title": "미국 소비자물가지수(CPI)",
@@ -2818,7 +2788,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "JNJ",
       "name": "존슨앤드존슨",
-      "detail": "2026년 4분기 · 예상 EPS 2.01",
+      "detail": "2026년 4분기 · 예상 EPS 2.63",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3388,7 +3358,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "CVX",
       "name": "셰브론",
-      "detail": "2026년 4분기 · 예상 EPS 5.63",
+      "detail": "2026년 4분기 · 예상 EPS 5.66",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3418,7 +3388,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "XOM",
       "name": "엑슨모빌 홀딩스",
-      "detail": "2026년 4분기 · 예상 EPS 4.08",
+      "detail": "2026년 4분기 · 예상 EPS 4.11",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3748,7 +3718,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "LIN",
       "name": "린드",
-      "detail": "2026년 4분기 · 예상 EPS 4.49",
+      "detail": "2026년 4분기 · 예상 EPS 4.67",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -4760,21 +4730,6 @@
       "source_url": "https://finance.yahoo.com/quote/ADI/"
     },
     {
-      "id": "2027-02-17|실적|de|디어 실적 발표",
-      "date": "2027-02-17",
-      "title": "디어 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "DE",
-      "name": "디어",
-      "detail": "예상 EPS 3.075",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Finnhub",
-      "source_url": "https://finnhub.io/"
-    },
-    {
       "id": "2027-02-18|실적|wmt|월마트 실적 발표",
       "date": "2027-02-18",
       "title": "월마트 실적 발표",
@@ -4848,21 +4803,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/000810.KS/"
-    },
-    {
-      "id": "2027-02-19|실적|wmt|월마트 실적 발표",
-      "date": "2027-02-19",
-      "title": "월마트 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "장 마감 후",
-      "symbol": "WMT",
-      "name": "월마트",
-      "detail": "예상 EPS 0.7798",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Finnhub",
-      "source_url": "https://finnhub.io/"
     },
     {
       "id": "2027-02-23|실적|hsbc|hsbc 홀딩스 adr 실적 발표",
@@ -5262,7 +5202,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:281",
-    "Finnhub": "ok:10"
+    "Yahoo Finance": "ok:279",
+    "Finnhub": "ok:8"
   }
 }
