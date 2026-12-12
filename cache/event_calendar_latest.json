@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-12 13:26 KST",
-  "range_start": "2025-12-12",
-  "range_end": "2027-12-12",
+  "collected_at": "2026-12-13 00:52 KST",
+  "range_start": "2025-12-13",
+  "range_end": "2027-12-13",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -680,81 +680,6 @@
       "source_url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201265&nttId=10094300"
     },
     {
-      "id": "2026-11-12|실적|011070|lg이노텍 실적 발표",
-      "date": "2026-11-12",
-      "title": "LG이노텍 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "011070",
-      "name": "LG이노텍",
-      "detail": "예상 EPS 5,681",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/011070.KS/"
-    },
-    {
-      "id": "2026-11-12|실적|056190|sfa 실적 발표",
-      "date": "2026-11-12",
-      "title": "SFA 실적 발표",
-      "category": "실적",
-      "market": "코스닥",
-      "time_kst": "시간 미정",
-      "symbol": "056190",
-      "name": "SFA",
-      "detail": "예상 EPS 867",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/056190.KQ/"
-    },
-    {
-      "id": "2026-11-12|실적|377300|카카오페이 실적 발표",
-      "date": "2026-11-12",
-      "title": "카카오페이 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "377300",
-      "name": "카카오페이",
-      "detail": "예상 EPS 282",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/377300.KS/"
-    },
-    {
-      "id": "2026-11-12|실적|012450|한화에어로스페이스 실적 발표",
-      "date": "2026-11-12",
-      "title": "한화에어로스페이스 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "012450",
-      "name": "한화에어로스페이스",
-      "detail": "예상 EPS 10,737",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/012450.KS/"
-    },
-    {
-      "id": "2026-11-13|실적|443060|hd현대마린솔루션 실적 발표",
-      "date": "2026-11-13",
-      "title": "HD현대마린솔루션 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "443060",
-      "name": "HD현대마린솔루션",
-      "detail": "예상 EPS 1,615",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/443060.KS/"
-    },
-    {
       "id": "2026-11-13|실적|035900|jyp ent. 실적 발표",
       "date": "2026-11-13",
       "title": "JYP Ent. 실적 발표",
@@ -783,21 +708,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/033780.KS/"
-    },
-    {
-      "id": "2026-11-13|실적|373220|lg에너지솔루션 실적 발표",
-      "date": "2026-11-13",
-      "title": "LG에너지솔루션 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "373220",
-      "name": "LG에너지솔루션",
-      "detail": "예상 EPS 1,555",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/373220.KS/"
     },
     {
       "id": "2026-11-13|실적|035420|naver 실적 발표",
@@ -890,36 +800,6 @@
       "source_url": "https://finance.yahoo.com/quote/034020.KS/"
     },
     {
-      "id": "2026-11-13|실적|141080|리가켐바이오 실적 발표",
-      "date": "2026-11-13",
-      "title": "리가켐바이오 실적 발표",
-      "category": "실적",
-      "market": "코스닥",
-      "time_kst": "시간 미정",
-      "symbol": "141080",
-      "name": "리가켐바이오",
-      "detail": "예상 EPS -1,462",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/141080.KQ/"
-    },
-    {
-      "id": "2026-11-13|실적|058470|리노공업 실적 발표",
-      "date": "2026-11-13",
-      "title": "리노공업 실적 발표",
-      "category": "실적",
-      "market": "코스닥",
-      "time_kst": "시간 미정",
-      "symbol": "058470",
-      "name": "리노공업",
-      "detail": "예상 EPS 557",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/058470.KQ/"
-    },
-    {
       "id": "2026-11-13|실적|mufg|미쓰비시 ufj 파이낸셜 그룹 adr 실적 발표",
       "date": "2026-11-13",
       "title": "미쓰비시 UFJ 파이낸셜 그룹 ADR 실적 발표",
@@ -935,21 +815,6 @@
       "source_url": "https://finance.yahoo.com/quote/MUFG/"
     },
     {
-      "id": "2026-11-13|실적|csco|시스코 시스템즈 실적 발표",
-      "date": "2026-11-13",
-      "title": "시스코 시스템즈 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "CSCO",
-      "name": "시스코 시스템즈",
-      "detail": "예상 EPS 1.32",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/CSCO/"
-    },
-    {
       "id": "2026-11-13|실적|222800|심텍 실적 발표",
       "date": "2026-11-13",
       "title": "심텍 실적 발표",
@@ -963,21 +828,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/222800.KQ/"
-    },
-    {
-      "id": "2026-11-13|실적|amat|어플라이드 머티어리얼즈 실적 발표",
-      "date": "2026-11-13",
-      "title": "어플라이드 머티어리얼즈 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "AMAT",
-      "name": "어플라이드 머티어리얼즈",
-      "detail": "예상 EPS 4.05",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/AMAT/"
     },
     {
       "id": "2026-11-13|실적|041510|에스엠 실적 발표",
@@ -1145,36 +995,6 @@
       "source_url": "https://finance.yahoo.com/quote/263750.KQ/"
     },
     {
-      "id": "2026-11-13|실적|003670|포스코퓨처엠 실적 발표",
-      "date": "2026-11-13",
-      "title": "포스코퓨처엠 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "003670",
-      "name": "포스코퓨처엠",
-      "detail": "예상 EPS 12.91",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/003670.KS/"
-    },
-    {
-      "id": "2026-11-13|실적|319660|피에스케이 실적 발표",
-      "date": "2026-11-13",
-      "title": "피에스케이 실적 발표",
-      "category": "실적",
-      "market": "코스닥",
-      "time_kst": "시간 미정",
-      "symbol": "319660",
-      "name": "피에스케이",
-      "detail": "예상 EPS 1,582",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/319660.KQ/"
-    },
-    {
       "id": "2026-11-13|실적|161390|한국타이어앤테크놀로지 실적 발표",
       "date": "2026-11-13",
       "title": "한국타이어앤테크놀로지 실적 발표",
@@ -1233,21 +1053,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/298040.KS/"
-    },
-    {
-      "id": "2026-11-13|실적|145020|휴젤 실적 발표",
-      "date": "2026-11-13",
-      "title": "휴젤 실적 발표",
-      "category": "실적",
-      "market": "코스닥",
-      "time_kst": "시간 미정",
-      "symbol": "145020",
-      "name": "휴젤",
-      "detail": "예상 EPS 1,161",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/145020.KQ/"
     },
     {
       "id": "2026-11-16|실적|009540|hd한국조선해양 실적 발표",
@@ -2360,6 +2165,21 @@
       "source_url": "https://finance.yahoo.com/quote/ORCL/"
     },
     {
+      "id": "2026-12-17|실적|acn|액센추어 실적 발표",
+      "date": "2026-12-17",
+      "title": "액센추어 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "22:30 KST · 장 시작 전",
+      "symbol": "ACN",
+      "name": "액센추어",
+      "detail": "2027년 1분기 · 예상 EPS 3.94",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/ACN/"
+    },
+    {
       "id": "2026-12-18|실적|mu|마이크론 테크놀로지 실적 발표",
       "date": "2026-12-18",
       "title": "마이크론 테크놀로지 실적 발표",
@@ -2688,21 +2508,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/RTX/"
-    },
-    {
-      "id": "2027-01-26|실적|lmt|록히드 마틴 실적 발표",
-      "date": "2027-01-26",
-      "title": "록히드 마틴 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "LMT",
-      "name": "록히드 마틴",
-      "detail": "2026년 4분기 · 예상 EPS 8.21",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/LMT/"
     },
     {
       "id": "2027-01-26|실적|unp|유니온 퍼시픽 실적 발표",
@@ -3388,7 +3193,7 @@
       "time_kst": "시간 미정",
       "symbol": "086790",
       "name": "하나금융지주",
-      "detail": "2026년 4분기 · 예상 EPS 2,623",
+      "detail": "2026년 4분기 · 예상 EPS 2,706",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3513,21 +3318,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/AMGN/"
-    },
-    {
-      "id": "2027-02-03|실적|ubs|ubs 그룹 ag 실적 발표",
-      "date": "2027-02-03",
-      "title": "UBS 그룹 AG 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "UBS",
-      "name": "UBS 그룹 AG",
-      "detail": "2026년 4분기 · 예상 EPS 0.77",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/UBS/"
     },
     {
       "id": "2027-02-03|실적|nvs|노바티스 adr 실적 발표",
@@ -4490,6 +4280,21 @@
       "source_url": "https://finance.yahoo.com/quote/MCD/"
     },
     {
+      "id": "2027-02-11|실적|ul|유니레버 adr 실적 발표",
+      "date": "2027-02-11",
+      "title": "유니레버 ADR 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "22:30 KST · 장 시작 전",
+      "symbol": "UL",
+      "name": "유니레버 ADR",
+      "detail": "실적 발표 예정",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/UL/"
+    },
+    {
       "id": "2027-02-11|실적|009540|hd한국조선해양 실적 발표",
       "date": "2027-02-11",
       "title": "HD한국조선해양 실적 발표",
@@ -5172,7 +4977,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:278",
+    "Yahoo Finance": "ok:265",
     "Finnhub": "ok:7"
   }
 }
