@@ -1,20 +1,53 @@
 {
-  "market_score": 20.0,
+  "market_score": 15.0,
   "market_state": "위험회피",
   "score_state": "매우 부담",
-  "summary": "매우 부담 구간입니다. 부담 요인: 반도체· S&P500· 금융.",
-  "confidence": 85.7,
+  "summary": "매우 부담 구간입니다. 부담 요인: 나스닥· 반도체· S&P500.",
+  "confidence": 100.0,
   "rows": [
     {
       "label": "나스닥",
       "symbol": "QQQ",
-      "trend": "데이터없음",
-      "effect": "데이터없음",
-      "risk_score": null,
-      "latest": null,
-      "ret20": null,
-      "ret60": null,
-      "available": false,
+      "trend": "하락",
+      "effect": "부담",
+      "risk_score": 0,
+      "latest": 631.1199951171875,
+      "ma20": 647.4329956054687,
+      "ma60": 693.804833984375,
+      "ret20": -4.628636929778995,
+      "ret60": -14.882595377570617,
+      "latest_text": "631.1",
+      "ret20_text": "-4.63%",
+      "ret60_text": "-14.88%",
+      "score_impact": -12.5,
+      "score_parts": [
+        {
+          "label": "20일선",
+          "result": "아래",
+          "value_text": "631.12 / 647.43",
+          "points": -15
+        },
+        {
+          "label": "60일선",
+          "result": "아래",
+          "value_text": "631.12 / 693.80",
+          "points": -15
+        },
+        {
+          "label": "20일 수익률",
+          "result": "하락",
+          "value_text": "-4.63%",
+          "points": -10
+        },
+        {
+          "label": "60일 수익률",
+          "result": "하락",
+          "value_text": "-14.88%",
+          "points": -10
+        }
+      ],
+      "meaning": "성장주 투자심리 부담",
+      "available": true,
       "weight": 25
     },
     {
@@ -23,38 +56,38 @@
       "trend": "하락",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 129.36000061035156,
-      "ma20": 135.79050216674804,
-      "ma60": 159.75949986775717,
-      "ret20": -13.355661107718564,
-      "ret60": -27.19905518994612,
-      "latest_text": "129.4",
-      "ret20_text": "-13.36%",
-      "ret60_text": "-27.20%",
+      "latest": 130.38999938964844,
+      "ma20": 135.2490020751953,
+      "ma60": 158.82522201538086,
+      "ret20": -7.668886657300911,
+      "ret60": -30.065793603371937,
+      "latest_text": "130.4",
+      "ret20_text": "-7.67%",
+      "ret60_text": "-30.07%",
       "score_impact": -12.5,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "129.36 / 135.79",
+          "value_text": "130.39 / 135.25",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "129.36 / 159.76",
+          "value_text": "130.39 / 158.83",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-13.36%",
+          "value_text": "-7.67%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-27.20%",
+          "value_text": "-30.07%",
           "points": -10
         }
       ],
@@ -68,38 +101,38 @@
       "trend": "하락",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 697.4299926757812,
-      "ma20": 722.4459991455078,
-      "ma60": 750.8838287353516,
-      "ret20": -7.548020574779213,
-      "ret60": -8.436504294352776,
-      "latest_text": "697.4",
-      "ret20_text": "-7.55%",
-      "ret60_text": "-8.44%",
+      "latest": 692.0399780273438,
+      "ma20": 720.0504974365234,
+      "ma60": 749.5261617024739,
+      "ret20": -6.474766320604197,
+      "ret60": -10.531353842618774,
+      "latest_text": "692.0",
+      "ret20_text": "-6.47%",
+      "ret60_text": "-10.53%",
       "score_impact": -7.5,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "697.43 / 722.45",
+          "value_text": "692.04 / 720.05",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "697.43 / 750.88",
+          "value_text": "692.04 / 749.53",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-7.55%",
+          "value_text": "-6.47%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-8.44%",
+          "value_text": "-10.53%",
           "points": -10
         }
       ],
@@ -113,38 +146,38 @@
       "trend": "하락",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 53.65999984741211,
-      "ma20": 56.133999824523926,
-      "ma60": 55.881333414713545,
-      "ret20": -8.554874627907749,
-      "ret60": -3.938418795025511,
-      "latest_text": "53.66",
-      "ret20_text": "-8.55%",
-      "ret60_text": "-3.94%",
+      "latest": 52.994998931884766,
+      "ma20": 55.874749755859376,
+      "ma60": 55.83291670481364,
+      "ret20": -8.911999563584994,
+      "ret60": -5.19678446278623,
+      "latest_text": "52.99",
+      "ret20_text": "-8.91%",
+      "ret60_text": "-5.20%",
       "score_impact": -5.0,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "53.66 / 56.13",
+          "value_text": "52.99 / 55.87",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "53.66 / 55.88",
+          "value_text": "52.99 / 55.83",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-8.55%",
+          "value_text": "-8.91%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-3.94%",
+          "value_text": "-5.20%",
           "points": -10
         }
       ],
@@ -158,38 +191,38 @@
       "trend": "상승",
       "effect": "우호",
       "risk_score": 100,
-      "latest": 82.33999633789062,
-      "ma20": 80.8479995727539,
-      "ma60": 80.23499984741211,
-      "ret20": 3.7288979426680413,
-      "ret60": 1.3415339543269234,
-      "latest_text": "82.34",
-      "ret20_text": "+3.73%",
-      "ret60_text": "+1.34%",
+      "latest": 82.31500244140625,
+      "ma20": 80.99474983215332,
+      "ma60": 80.24358317057292,
+      "ret20": 3.6974115514496475,
+      "ret60": 0.629583582438964,
+      "latest_text": "82.32",
+      "ret20_text": "+3.70%",
+      "ret60_text": "+0.63%",
       "score_impact": 5.0,
       "score_parts": [
         {
           "label": "20일선",
           "result": "위",
-          "value_text": "82.34 / 80.85",
+          "value_text": "82.32 / 80.99",
           "points": 15
         },
         {
           "label": "60일선",
           "result": "위",
-          "value_text": "82.34 / 80.23",
+          "value_text": "82.32 / 80.24",
           "points": 15
         },
         {
           "label": "20일 수익률",
           "result": "상승",
-          "value_text": "+3.73%",
+          "value_text": "+3.70%",
           "points": 10
         },
         {
           "label": "60일 수익률",
           "result": "상승",
-          "value_text": "+1.34%",
+          "value_text": "+0.63%",
           "points": 10
         }
       ],
@@ -203,38 +236,38 @@
       "trend": "상승",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 105.91799926757812,
-      "ma20": 104.5903995513916,
-      "ma60": 102.84596684773763,
-      "ret20": 2.286814240494728,
-      "ret60": 5.464501588893755,
-      "latest_text": "105.9",
-      "ret20_text": "+2.29%",
-      "ret60_text": "+5.46%",
+      "latest": 105.7300033569336,
+      "ma20": 104.58099975585938,
+      "ma60": 102.84283358256022,
+      "ret20": 2.10526339056325,
+      "ret60": 5.277310600072438,
+      "latest_text": "105.7",
+      "ret20_text": "+2.11%",
+      "ret60_text": "+5.28%",
       "score_impact": -5.0,
       "score_parts": [
         {
           "label": "20일선",
           "result": "위",
-          "value_text": "105.92 / 104.59",
+          "value_text": "105.73 / 104.58",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "위",
-          "value_text": "105.92 / 102.85",
+          "value_text": "105.73 / 102.84",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "상승",
-          "value_text": "+2.29%",
+          "value_text": "+2.11%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "상승",
-          "value_text": "+5.46%",
+          "value_text": "+5.28%",
           "points": -10
         }
       ],
@@ -248,38 +281,38 @@
       "trend": "하락",
       "effect": "우호",
       "risk_score": 100,
-      "latest": 4.859000205993652,
-      "ma20": 4.981350016593933,
-      "ma60": 5.055100003878276,
-      "ret20": -5.723702184560042,
-      "ret60": -2.7811111431249924,
-      "latest_text": "4.86%",
-      "ret20_text": "-5.72%",
-      "ret60_text": "-2.78%",
+      "latest": 4.8389997482299805,
+      "ma20": 4.967250013351441,
+      "ma60": 5.0530333360036215,
+      "ret20": -5.506738432787706,
+      "ret60": -2.4984903678986647,
+      "latest_text": "4.84%",
+      "ret20_text": "-5.51%",
+      "ret60_text": "-2.50%",
       "score_impact": 2.5,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "4.86 / 4.98",
+          "value_text": "4.84 / 4.97",
           "points": 15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "4.86 / 5.06",
+          "value_text": "4.84 / 5.05",
           "points": 15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-5.72%",
+          "value_text": "-5.51%",
           "points": 10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-2.78%",
+          "value_text": "-2.50%",
           "points": 10
         }
       ],
@@ -295,38 +328,38 @@
       "trend": "상승",
       "effect": "우호",
       "risk_score": 100,
-      "latest": 82.33999633789062,
-      "ma20": 80.8479995727539,
-      "ma60": 80.23499984741211,
-      "ret20": 3.7288979426680413,
-      "ret60": 1.3415339543269234,
-      "latest_text": "82.34",
-      "ret20_text": "+3.73%",
-      "ret60_text": "+1.34%",
+      "latest": 82.31500244140625,
+      "ma20": 80.99474983215332,
+      "ma60": 80.24358317057292,
+      "ret20": 3.6974115514496475,
+      "ret60": 0.629583582438964,
+      "latest_text": "82.32",
+      "ret20_text": "+3.70%",
+      "ret60_text": "+0.63%",
       "score_impact": 5.0,
       "score_parts": [
         {
           "label": "20일선",
           "result": "위",
-          "value_text": "82.34 / 80.85",
+          "value_text": "82.32 / 80.99",
           "points": 15
         },
         {
           "label": "60일선",
           "result": "위",
-          "value_text": "82.34 / 80.23",
+          "value_text": "82.32 / 80.24",
           "points": 15
         },
         {
           "label": "20일 수익률",
           "result": "상승",
-          "value_text": "+3.73%",
+          "value_text": "+3.70%",
           "points": 10
         },
         {
           "label": "60일 수익률",
           "result": "상승",
-          "value_text": "+1.34%",
+          "value_text": "+0.63%",
           "points": 10
         }
       ],
@@ -340,38 +373,38 @@
       "trend": "하락",
       "effect": "우호",
       "risk_score": 100,
-      "latest": 4.859000205993652,
-      "ma20": 4.981350016593933,
-      "ma60": 5.055100003878276,
-      "ret20": -5.723702184560042,
-      "ret60": -2.7811111431249924,
-      "latest_text": "4.86%",
-      "ret20_text": "-5.72%",
-      "ret60_text": "-2.78%",
+      "latest": 4.8389997482299805,
+      "ma20": 4.967250013351441,
+      "ma60": 5.0530333360036215,
+      "ret20": -5.506738432787706,
+      "ret60": -2.4984903678986647,
+      "latest_text": "4.84%",
+      "ret20_text": "-5.51%",
+      "ret60_text": "-2.50%",
       "score_impact": 2.5,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "4.86 / 4.98",
+          "value_text": "4.84 / 4.97",
           "points": 15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "4.86 / 5.06",
+          "value_text": "4.84 / 5.05",
           "points": 15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-5.72%",
+          "value_text": "-5.51%",
           "points": 10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-2.78%",
+          "value_text": "-2.50%",
           "points": 10
         }
       ],
@@ -380,43 +413,88 @@
       "weight": 5
     },
     {
-      "label": "반도체",
-      "symbol": "SOXX",
+      "label": "나스닥",
+      "symbol": "QQQ",
       "trend": "하락",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 129.36000061035156,
-      "ma20": 135.79050216674804,
-      "ma60": 159.75949986775717,
-      "ret20": -13.355661107718564,
-      "ret60": -27.19905518994612,
-      "latest_text": "129.4",
-      "ret20_text": "-13.36%",
-      "ret60_text": "-27.20%",
+      "latest": 631.1199951171875,
+      "ma20": 647.4329956054687,
+      "ma60": 693.804833984375,
+      "ret20": -4.628636929778995,
+      "ret60": -14.882595377570617,
+      "latest_text": "631.1",
+      "ret20_text": "-4.63%",
+      "ret60_text": "-14.88%",
       "score_impact": -12.5,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "129.36 / 135.79",
+          "value_text": "631.12 / 647.43",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "129.36 / 159.76",
+          "value_text": "631.12 / 693.80",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-13.36%",
+          "value_text": "-4.63%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-27.20%",
+          "value_text": "-14.88%",
+          "points": -10
+        }
+      ],
+      "meaning": "성장주 투자심리 부담",
+      "available": true,
+      "weight": 25
+    },
+    {
+      "label": "반도체",
+      "symbol": "SOXX",
+      "trend": "하락",
+      "effect": "부담",
+      "risk_score": 0,
+      "latest": 130.38999938964844,
+      "ma20": 135.2490020751953,
+      "ma60": 158.82522201538086,
+      "ret20": -7.668886657300911,
+      "ret60": -30.065793603371937,
+      "latest_text": "130.4",
+      "ret20_text": "-7.67%",
+      "ret60_text": "-30.07%",
+      "score_impact": -12.5,
+      "score_parts": [
+        {
+          "label": "20일선",
+          "result": "아래",
+          "value_text": "130.39 / 135.25",
+          "points": -15
+        },
+        {
+          "label": "60일선",
+          "result": "아래",
+          "value_text": "130.39 / 158.83",
+          "points": -15
+        },
+        {
+          "label": "20일 수익률",
+          "result": "하락",
+          "value_text": "-7.67%",
+          "points": -10
+        },
+        {
+          "label": "60일 수익률",
+          "result": "하락",
+          "value_text": "-30.07%",
           "points": -10
         }
       ],
@@ -430,38 +508,38 @@
       "trend": "하락",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 697.4299926757812,
-      "ma20": 722.4459991455078,
-      "ma60": 750.8838287353516,
-      "ret20": -7.548020574779213,
-      "ret60": -8.436504294352776,
-      "latest_text": "697.4",
-      "ret20_text": "-7.55%",
-      "ret60_text": "-8.44%",
+      "latest": 692.0399780273438,
+      "ma20": 720.0504974365234,
+      "ma60": 749.5261617024739,
+      "ret20": -6.474766320604197,
+      "ret60": -10.531353842618774,
+      "latest_text": "692.0",
+      "ret20_text": "-6.47%",
+      "ret60_text": "-10.53%",
       "score_impact": -7.5,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "697.43 / 722.45",
+          "value_text": "692.04 / 720.05",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "697.43 / 750.88",
+          "value_text": "692.04 / 749.53",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-7.55%",
+          "value_text": "-6.47%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-8.44%",
+          "value_text": "-10.53%",
           "points": -10
         }
       ],
@@ -475,38 +553,38 @@
       "trend": "하락",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 53.65999984741211,
-      "ma20": 56.133999824523926,
-      "ma60": 55.881333414713545,
-      "ret20": -8.554874627907749,
-      "ret60": -3.938418795025511,
-      "latest_text": "53.66",
-      "ret20_text": "-8.55%",
-      "ret60_text": "-3.94%",
+      "latest": 52.994998931884766,
+      "ma20": 55.874749755859376,
+      "ma60": 55.83291670481364,
+      "ret20": -8.911999563584994,
+      "ret60": -5.19678446278623,
+      "latest_text": "52.99",
+      "ret20_text": "-8.91%",
+      "ret60_text": "-5.20%",
       "score_impact": -5.0,
       "score_parts": [
         {
           "label": "20일선",
           "result": "아래",
-          "value_text": "53.66 / 56.13",
+          "value_text": "52.99 / 55.87",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "아래",
-          "value_text": "53.66 / 55.88",
+          "value_text": "52.99 / 55.83",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "하락",
-          "value_text": "-8.55%",
+          "value_text": "-8.91%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "하락",
-          "value_text": "-3.94%",
+          "value_text": "-5.20%",
           "points": -10
         }
       ],
@@ -520,38 +598,38 @@
       "trend": "상승",
       "effect": "부담",
       "risk_score": 0,
-      "latest": 105.91799926757812,
-      "ma20": 104.5903995513916,
-      "ma60": 102.84596684773763,
-      "ret20": 2.286814240494728,
-      "ret60": 5.464501588893755,
-      "latest_text": "105.9",
-      "ret20_text": "+2.29%",
-      "ret60_text": "+5.46%",
+      "latest": 105.7300033569336,
+      "ma20": 104.58099975585938,
+      "ma60": 102.84283358256022,
+      "ret20": 2.10526339056325,
+      "ret60": 5.277310600072438,
+      "latest_text": "105.7",
+      "ret20_text": "+2.11%",
+      "ret60_text": "+5.28%",
       "score_impact": -5.0,
       "score_parts": [
         {
           "label": "20일선",
           "result": "위",
-          "value_text": "105.92 / 104.59",
+          "value_text": "105.73 / 104.58",
           "points": -15
         },
         {
           "label": "60일선",
           "result": "위",
-          "value_text": "105.92 / 102.85",
+          "value_text": "105.73 / 102.84",
           "points": -15
         },
         {
           "label": "20일 수익률",
           "result": "상승",
-          "value_text": "+2.29%",
+          "value_text": "+2.11%",
           "points": -10
         },
         {
           "label": "60일 수익률",
           "result": "상승",
-          "value_text": "+5.46%",
+          "value_text": "+5.28%",
           "points": -10
         }
       ],
@@ -561,7 +639,7 @@
     }
   ],
   "total_weight": 100,
-  "used_weight": 75,
+  "used_weight": 100,
   "usdkrw": {
     "symbol": "KRW=X",
     "name": "원·달러 환율",
@@ -1088,41 +1166,41 @@
       1317.099976,
       1325.910034,
       1323.319946,
-      1339.130005
+      1340.839966
     ],
-    "close": 1339.1300048828125,
+    "close": 1340.8399658203125,
     "rows": [
       {
         "period": 20,
-        "average": 1329.3960021972657,
-        "distance_pct": 0.7322124234959434,
+        "average": 1329.4815002441405,
+        "distance_pct": 0.8543530371867636,
         "direction": "하락 중",
-        "slope_pct": -0.2182316043934228
+        "slope_pct": -0.21181429435379628
       },
       {
         "period": 60,
-        "average": 1337.3583333333333,
-        "distance_pct": 0.13247545592835264,
+        "average": 1337.3868326822917,
+        "distance_pct": 0.2582000251262475,
         "direction": "하락 중",
-        "slope_pct": -0.3174279240017237
+        "slope_pct": -0.31530367028762846
       },
       {
         "period": 120,
-        "average": 1381.7275838216146,
-        "distance_pct": -3.082921658188567,
+        "average": 1381.7418334960937,
+        "distance_pct": -2.9601671371772094,
         "direction": "하락 중",
-        "slope_pct": -0.646393146652306
+        "slope_pct": -0.6453685188077456
       },
       {
         "period": 200,
-        "average": 1428.6526995849608,
-        "distance_pct": -6.266232145024164,
+        "average": 1428.6612493896484,
+        "distance_pct": -6.1471033533565,
         "direction": "하락 중",
-        "slope_pct": -0.2614392809442973
+        "slope_pct": -0.2608423932512843
       }
     ],
     "source": "Yahoo Finance (KRW=X)"
   },
-  "collected_at": "2026-12-15 17:52 KST",
+  "collected_at": "2026-12-16 05:41 KST",
   "source": "yfinance"
 }
