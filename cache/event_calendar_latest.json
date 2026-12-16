@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-16 05:41 KST",
+  "collected_at": "2026-12-16 14:15 KST",
   "range_start": "2025-12-16",
   "range_end": "2027-12-16",
   "events": [
@@ -1655,21 +1655,6 @@
       "source_url": "https://finance.yahoo.com/quote/ORCL/"
     },
     {
-      "id": "2026-12-17|실적|acn|액센추어 실적 발표",
-      "date": "2026-12-17",
-      "title": "액센추어 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "ACN",
-      "name": "액센추어",
-      "detail": "2027년 1분기 · 예상 EPS 3.94",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/ACN/"
-    },
-    {
       "id": "2026-12-18|실적|mu|마이크론 테크놀로지 실적 발표",
       "date": "2026-12-18",
       "title": "마이크론 테크놀로지 실적 발표",
@@ -1938,6 +1923,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/NFLX/"
+    },
+    {
+      "id": "2027-01-22|실적|isrg|인튜이티브 서지컬 실적 발표",
+      "date": "2027-01-22",
+      "title": "인튜이티브 서지컬 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "06:00 KST · 장 마감 후",
+      "symbol": "ISRG",
+      "name": "인튜이티브 서지컬",
+      "detail": "2026년 4분기 · 예상 EPS 2.95",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/ISRG/"
     },
     {
       "id": "2027-01-22|실적|pg|p&g(프록터 & 갬블) 실적 발표",
