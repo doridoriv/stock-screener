@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-18 16:02 KST",
-  "range_start": "2025-12-18",
-  "range_end": "2027-12-18",
+  "collected_at": "2026-12-19 02:09 KST",
+  "range_start": "2025-12-19",
+  "range_end": "2027-12-19",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -680,21 +680,6 @@
       "source_url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201265&nttId=10094300"
     },
     {
-      "id": "2026-11-18|실적|tjx|tjx 컴퍼니스 실적 발표",
-      "date": "2026-11-18",
-      "title": "TJX 컴퍼니스 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "TJX",
-      "name": "TJX 컴퍼니스",
-      "detail": "예상 EPS 1.34",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/TJX/"
-    },
-    {
       "id": "2026-11-19|실적|baba|알리바바 그룹 홀딩 adr 실적 발표",
       "date": "2026-11-19",
       "title": "알리바바 그룹 홀딩 ADR 실적 발표",
@@ -723,21 +708,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/WMT/"
-    },
-    {
-      "id": "2026-11-19|실적|panw|팔로 알토 네트웍스 실적 발표",
-      "date": "2026-11-19",
-      "title": "팔로 알토 네트웍스 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "PANW",
-      "name": "팔로 알토 네트웍스",
-      "detail": "예상 EPS 0.97",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/PANW/"
     },
     {
       "id": "2026-11-23|실적|crwd|크라우드 스트라이크 홀딩스 실적 발표",
@@ -1018,7 +988,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "UNH",
       "name": "유나이티드헬스 그룹",
-      "detail": "2026년 4분기 · 예상 EPS 2.37",
+      "detail": "2026년 4분기 · 예상 EPS 2.38",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -1303,7 +1273,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "UNP",
       "name": "유니온 퍼시픽",
-      "detail": "2026년 4분기 · 예상 EPS 3.31",
+      "detail": "2026년 4분기 · 예상 EPS 3.32",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -1498,7 +1468,7 @@
       "time_kst": "시간 미정",
       "symbol": "000660",
       "name": "SK하이닉스",
-      "detail": "2026년 4분기 · 예상 EPS 118,054",
+      "detail": "2026년 4분기 · 예상 EPS 118,227",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -1543,7 +1513,7 @@
       "time_kst": "시간 미정",
       "symbol": "005930",
       "name": "삼성전자",
-      "detail": "2026년 4분기 · 예상 EPS 16,447",
+      "detail": "2026년 4분기 · 예상 EPS 16,347",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2278,7 +2248,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "LIN",
       "name": "린드",
-      "detail": "2026년 4분기 · 예상 EPS 4.67",
+      "detail": "2026년 4분기 · 예상 EPS 4.49",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3807,7 +3777,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:186",
+    "Yahoo Finance": "ok:184",
     "Finnhub": "ok:9"
   }
 }
