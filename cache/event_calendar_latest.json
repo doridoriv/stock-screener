@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-22 05:32 KST",
+  "collected_at": "2026-12-22 16:47 KST",
   "range_start": "2025-12-22",
   "range_end": "2027-12-22",
   "events": [
@@ -905,21 +905,6 @@
       "source_url": "https://finance.yahoo.com/quote/ORCL/"
     },
     {
-      "id": "2026-12-17|실적|acn|액센추어 실적 발표",
-      "date": "2026-12-17",
-      "title": "액센추어 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "ACN",
-      "name": "액센추어",
-      "detail": "예상 EPS 3.93",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/ACN/"
-    },
-    {
       "id": "2026-12-18|실적|mu|마이크론 테크놀로지 실적 발표",
       "date": "2026-12-18",
       "title": "마이크론 테크놀로지 실적 발표",
@@ -963,21 +948,6 @@
       "status": "확정",
       "source": "U.S. Bureau of Economic Analysis",
       "source_url": "https://www.bea.gov/news/schedule/full"
-    },
-    {
-      "id": "2027-01-12|실적|unh|유나이티드헬스 그룹 실적 발표",
-      "date": "2027-01-12",
-      "title": "유나이티드헬스 그룹 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "UNH",
-      "name": "유나이티드헬스 그룹",
-      "detail": "2026년 4분기 · 예상 EPS 2.39",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/UNH/"
     },
     {
       "id": "2027-01-14|실적|tsm|tsmc adr 실적 발표",
@@ -1033,7 +1003,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "C",
       "name": "씨티그룹",
-      "detail": "2026년 4분기 · 예상 EPS 2.26",
+      "detail": "2026년 4분기 · 예상 EPS 2.23",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -1048,7 +1018,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "WFC",
       "name": "웰스파고",
-      "detail": "2026년 4분기 · 예상 EPS 1.86",
+      "detail": "2026년 4분기 · 예상 EPS 1.85",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -1063,7 +1033,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "JPM",
       "name": "제이피모간체이스",
-      "detail": "2026년 4분기 · 예상 EPS 5.82",
+      "detail": "2026년 4분기 · 예상 EPS 5.81",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -1083,6 +1053,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/BAC/"
+    },
+    {
+      "id": "2027-01-15|실적|unh|유나이티드헬스 그룹 실적 발표",
+      "date": "2027-01-15",
+      "title": "유나이티드헬스 그룹 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "22:30 KST · 장 시작 전",
+      "symbol": "UNH",
+      "name": "유나이티드헬스 그룹",
+      "detail": "2026년 4분기 · 예상 EPS 2.39",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/UNH/"
     },
     {
       "id": "2027-01-16|실적|hdb|hdfc 뱅크 adr 실적 발표",
@@ -1108,7 +1093,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "GS",
       "name": "골드만삭스",
-      "detail": "2026년 4분기 · 예상 EPS 15.45",
+      "detail": "2026년 4분기 · 예상 EPS 15.56",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -1188,6 +1173,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/NFLX/"
+    },
+    {
+      "id": "2027-01-22|실적|isrg|인튜이티브 서지컬 실적 발표",
+      "date": "2027-01-22",
+      "title": "인튜이티브 서지컬 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "06:00 KST · 장 마감 후",
+      "symbol": "ISRG",
+      "name": "인튜이티브 서지컬",
+      "detail": "2026년 4분기 · 예상 EPS 2.95",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/ISRG/"
     },
     {
       "id": "2027-01-22|실적|pg|p&g(프록터 & 갬블) 실적 발표",
@@ -2113,7 +2113,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "LLY",
       "name": "일라이 릴리",
-      "detail": "2026년 4분기 · 예상 EPS 11.25",
+      "detail": "2026년 4분기 · 예상 EPS 11.26",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3463,7 +3463,7 @@
       "time_kst": "시간 미정",
       "symbol": "AVGO",
       "name": "브로드컴",
-      "detail": "예상 EPS 4.3326",
+      "detail": "예상 EPS 4.3348",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -3485,21 +3485,6 @@
       "source_url": "https://finnhub.io/"
     },
     {
-      "id": "2027-03-03|실적|cost|코스트코 홀세일 실적 발표",
-      "date": "2027-03-03",
-      "title": "코스트코 홀세일 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "COST",
-      "name": "코스트코 홀세일",
-      "detail": "예상 EPS 5.0348",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Finnhub",
-      "source_url": "https://finnhub.io/"
-    },
-    {
       "id": "2027-03-04|실적|avgo|브로드컴 실적 발표",
       "date": "2027-03-04",
       "title": "브로드컴 실적 발표",
@@ -3513,6 +3498,51 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/AVGO/"
+    },
+    {
+      "id": "2027-03-04|실적|cost|코스트코 홀세일 실적 발표",
+      "date": "2027-03-04",
+      "title": "코스트코 홀세일 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "COST",
+      "name": "코스트코 홀세일",
+      "detail": "예상 EPS 4.965",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
+    },
+    {
+      "id": "2027-03-04|실적|mrvl|마벨 테크놀로지 그룹 실적 발표",
+      "date": "2027-03-04",
+      "title": "마벨 테크놀로지 그룹 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "장 마감 후",
+      "symbol": "MRVL",
+      "name": "마벨 테크놀로지 그룹",
+      "detail": "예상 EPS 1.4878",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
+    },
+    {
+      "id": "2027-03-05|실적|mrvl|마벨 테크놀로지 그룹 실적 발표",
+      "date": "2027-03-05",
+      "title": "마벨 테크놀로지 그룹 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "06:00 KST · 장 마감 후",
+      "symbol": "MRVL",
+      "name": "마벨 테크놀로지 그룹",
+      "detail": "2027년 4분기 · 예상 EPS 1.47",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/MRVL/"
     },
     {
       "id": "2027-03-05|실적|cost|코스트코 홀세일 실적 발표",
@@ -3530,21 +3560,6 @@
       "source_url": "https://finance.yahoo.com/quote/COST/"
     },
     {
-      "id": "2027-03-05|실적|mrvl|마벨 테크놀로지 그룹 실적 발표",
-      "date": "2027-03-05",
-      "title": "마벨 테크놀로지 그룹 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "장 마감 후",
-      "symbol": "MRVL",
-      "name": "마벨 테크놀로지 그룹",
-      "detail": "예상 EPS 1.4878",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Finnhub",
-      "source_url": "https://finnhub.io/"
-    },
-    {
       "id": "2027-03-08|실적|orcl|오라클 실적 발표",
       "date": "2027-03-08",
       "title": "오라클 실적 발표",
@@ -3553,7 +3568,7 @@
       "time_kst": "시간 미정",
       "symbol": "ORCL",
       "name": "오라클",
-      "detail": "예상 EPS 2.0668",
+      "detail": "예상 EPS 2.1148",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -3598,7 +3613,7 @@
       "time_kst": "시간 미정",
       "symbol": "MU",
       "name": "마이크론 테크놀로지",
-      "detail": "예상 EPS 43.5775",
+      "detail": "예상 EPS 44.8094",
       "importance": "기업",
       "status": "예상",
       "source": "Finnhub",
@@ -3620,21 +3635,6 @@
       "source_url": "https://finnhub.io/"
     },
     {
-      "id": "2027-03-17|실적|acn|액센추어 실적 발표",
-      "date": "2027-03-17",
-      "title": "액센추어 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "ACN",
-      "name": "액센추어",
-      "detail": "예상 EPS 3.1577",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Finnhub",
-      "source_url": "https://finnhub.io/"
-    },
-    {
       "id": "2027-03-18|금리|fomc 금리결정·경제전망",
       "date": "2027-03-18",
       "title": "FOMC 금리결정·경제전망",
@@ -3648,21 +3648,6 @@
       "status": "확정",
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-      "id": "2027-03-18|실적|acn|액센추어 실적 발표",
-      "date": "2027-03-18",
-      "title": "액센추어 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "21:30 KST · 장 시작 전",
-      "symbol": "ACN",
-      "name": "액센추어",
-      "detail": "2027년 2분기 · 예상 EPS 2.92",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/ACN/"
     },
     {
       "id": "2027-04-29|금리|fomc 금리결정",
@@ -3762,7 +3747,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:183",
-    "Finnhub": "ok:9"
+    "Yahoo Finance": "ok:182",
+    "Finnhub": "ok:8"
   }
 }
