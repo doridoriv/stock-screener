@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-23 03:19 KST",
+  "collected_at": "2026-12-23 16:41 KST",
   "range_start": "2025-12-23",
   "range_end": "2027-12-23",
   "events": [
@@ -770,21 +770,6 @@
       "source_url": "https://finance.yahoo.com/quote/DE/"
     },
     {
-      "id": "2026-12-02|실적|mrvl|마벨 테크놀로지 그룹 실적 발표",
-      "date": "2026-12-02",
-      "title": "마벨 테크놀로지 그룹 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "MRVL",
-      "name": "마벨 테크놀로지 그룹",
-      "detail": "예상 EPS 1.10",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/MRVL/"
-    },
-    {
       "id": "2026-12-03|실적|ry|로열 뱅크 오브 캐나다 실적 발표",
       "date": "2026-12-03",
       "title": "로열 뱅크 오브 캐나다 실적 발표",
@@ -903,6 +888,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/ORCL/"
+    },
+    {
+      "id": "2026-12-17|실적|acn|액센추어 실적 발표",
+      "date": "2026-12-17",
+      "title": "액센추어 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "ACN",
+      "name": "액센추어",
+      "detail": "예상 EPS 3.93",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/ACN/"
     },
     {
       "id": "2026-12-18|실적|mu|마이크론 테크놀로지 실적 발표",
@@ -3530,36 +3530,6 @@
       "source_url": "https://finnhub.io/"
     },
     {
-      "id": "2027-03-04|실적|mrvl|마벨 테크놀로지 그룹 실적 발표",
-      "date": "2027-03-04",
-      "title": "마벨 테크놀로지 그룹 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "장 마감 후",
-      "symbol": "MRVL",
-      "name": "마벨 테크놀로지 그룹",
-      "detail": "예상 EPS 1.4878",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Finnhub",
-      "source_url": "https://finnhub.io/"
-    },
-    {
-      "id": "2027-03-05|실적|mrvl|마벨 테크놀로지 그룹 실적 발표",
-      "date": "2027-03-05",
-      "title": "마벨 테크놀로지 그룹 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "06:00 KST · 장 마감 후",
-      "symbol": "MRVL",
-      "name": "마벨 테크놀로지 그룹",
-      "detail": "2027년 4분기 · 예상 EPS 1.47",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/MRVL/"
-    },
-    {
       "id": "2027-03-05|실적|cost|코스트코 홀세일 실적 발표",
       "date": "2027-03-05",
       "title": "코스트코 홀세일 실적 발표",
@@ -3663,6 +3633,21 @@
       "status": "확정",
       "source": "Federal Reserve",
       "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "2027-03-18|실적|acn|액센추어 실적 발표",
+      "date": "2027-03-18",
+      "title": "액센추어 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "시간 미정",
+      "symbol": "ACN",
+      "name": "액센추어",
+      "detail": "예상 EPS 2.9618",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Finnhub",
+      "source_url": "https://finnhub.io/"
     },
     {
       "id": "2027-04-29|금리|fomc 금리결정",
