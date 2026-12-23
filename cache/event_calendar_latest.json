@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-23 16:41 KST",
-  "range_start": "2025-12-23",
-  "range_end": "2027-12-23",
+  "collected_at": "2026-12-24 03:15 KST",
+  "range_start": "2025-12-24",
+  "range_end": "2027-12-24",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -680,21 +680,6 @@
       "source_url": "https://www.bok.or.kr/portal/bbs/B0000502/view.do?menuNo=201265&nttId=10094300"
     },
     {
-      "id": "2026-11-23|실적|crwd|크라우드 스트라이크 홀딩스 실적 발표",
-      "date": "2026-11-23",
-      "title": "크라우드 스트라이크 홀딩스 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "CRWD",
-      "name": "크라우드 스트라이크 홀딩스",
-      "detail": "예상 EPS 0.31",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/CRWD/"
-    },
-    {
       "id": "2026-11-24|실적|adi|애널로그 디바이시스 실적 발표",
       "date": "2026-11-24",
       "title": "애널로그 디바이시스 실적 발표",
@@ -1258,7 +1243,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "UNP",
       "name": "유니온 퍼시픽",
-      "detail": "2026년 4분기 · 예상 EPS 3.33",
+      "detail": "2026년 4분기 · 예상 EPS 3.34",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2218,7 +2203,7 @@
       "time_kst": "06:00 KST · 장 마감 후",
       "symbol": "QCOM",
       "name": "퀄컴",
-      "detail": "2027년 1분기 · 예상 EPS 2.25",
+      "detail": "2027년 1분기 · 예상 EPS 2.27",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3538,7 +3523,7 @@
       "time_kst": "06:00 KST · 장 마감 후",
       "symbol": "COST",
       "name": "코스트코 홀세일",
-      "detail": "2027년 2분기 · 예상 EPS 4.86",
+      "detail": "2027년 2분기 · 예상 EPS 4.85",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3747,7 +3732,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:183",
+    "Yahoo Finance": "ok:182",
     "Finnhub": "ok:8"
   }
 }
