@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-25 16:55 KST",
-  "range_start": "2025-12-25",
-  "range_end": "2027-12-25",
+  "collected_at": "2026-12-26 03:00 KST",
+  "range_start": "2025-12-26",
+  "range_end": "2027-12-26",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -708,21 +708,6 @@
       "status": "확정",
       "source": "U.S. Bureau of Economic Analysis",
       "source_url": "https://www.bea.gov/news/schedule/full"
-    },
-    {
-      "id": "2026-11-25|실적|de|디어 실적 발표",
-      "date": "2026-11-25",
-      "title": "디어 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "시간 미정",
-      "symbol": "DE",
-      "name": "디어",
-      "detail": "예상 EPS 4.05",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/DE/"
     },
     {
       "id": "2026-12-03|실적|ry|로열 뱅크 오브 캐나다 실적 발표",
@@ -2173,7 +2158,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "LIN",
       "name": "린드",
-      "detail": "2026년 4분기 · 예상 EPS 2.70",
+      "detail": "2026년 4분기 · 예상 EPS 4.67",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -3732,7 +3717,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:182",
+    "Yahoo Finance": "ok:181",
     "Finnhub": "ok:8"
   }
 }
