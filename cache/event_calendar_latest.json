@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-25 03:02 KST",
+  "collected_at": "2026-12-25 16:55 KST",
   "range_start": "2025-12-25",
   "range_end": "2027-12-25",
   "events": [
@@ -1033,7 +1033,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "GS",
       "name": "골드만삭스",
-      "detail": "2026년 4분기 · 예상 EPS 15.33",
+      "detail": "2026년 4분기 · 예상 EPS 15.22",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2863,7 +2863,7 @@
       "time_kst": "시간 미정",
       "symbol": "030200",
       "name": "KT",
-      "detail": "2026년 4분기 · 예상 EPS 940",
+      "detail": "2026년 4분기 · 예상 EPS 671",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
