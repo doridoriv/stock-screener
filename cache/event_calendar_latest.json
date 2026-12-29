@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collected_at": "2026-12-29 06:57 KST",
+  "collected_at": "2026-12-29 17:42 KST",
   "range_start": "2025-12-29",
   "range_end": "2027-12-29",
   "events": [
@@ -2158,7 +2158,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "LIN",
       "name": "린드",
-      "detail": "2026년 4분기 · 예상 EPS 4.67",
+      "detail": "2026년 4분기 · 예상 EPS 4.49",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
@@ -2803,7 +2803,7 @@
       "time_kst": "22:30 KST · 장 시작 전",
       "symbol": "PEP",
       "name": "펩시코",
-      "detail": "2026년 4분기 · 예상 EPS 2.24",
+      "detail": "2026년 4분기 · 예상 EPS 2.23",
       "importance": "기업",
       "status": "예상",
       "source": "Yahoo Finance",
