@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-29 17:42 KST",
-  "range_start": "2025-12-29",
-  "range_end": "2027-12-29",
+  "collected_at": "2026-12-30 04:18 KST",
+  "range_start": "2025-12-30",
+  "range_end": "2027-12-30",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -1640,6 +1640,21 @@
       "source_url": "https://finance.yahoo.com/quote/373220.KS/"
     },
     {
+      "id": "2027-01-28|실적|010060|oci홀딩스 실적 발표",
+      "date": "2027-01-28",
+      "title": "OCI홀딩스 실적 발표",
+      "category": "실적",
+      "market": "코스피",
+      "time_kst": "시간 미정",
+      "symbol": "010060",
+      "name": "OCI홀딩스",
+      "detail": "2026년 4분기",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/010060.KS/"
+    },
+    {
       "id": "2027-01-28|실적|005490|posco홀딩스 실적 발표",
       "date": "2027-01-28",
       "title": "POSCO홀딩스 실적 발표",
@@ -1713,21 +1728,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/064350.KS/"
-    },
-    {
-      "id": "2027-01-28|실적|004020|현대제철 실적 발표",
-      "date": "2027-01-28",
-      "title": "현대제철 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "004020",
-      "name": "현대제철",
-      "detail": "2026년 4분기 · 예상 EPS 507",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/004020.KS/"
     },
     {
       "id": "2027-01-28|실적|005380|현대차 실적 발표",
@@ -2238,21 +2238,6 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/PM/"
-    },
-    {
-      "id": "2027-02-04|실적|138930|bnk금융지주 실적 발표",
-      "date": "2027-02-04",
-      "title": "BNK금융지주 실적 발표",
-      "category": "실적",
-      "market": "코스피",
-      "time_kst": "시간 미정",
-      "symbol": "138930",
-      "name": "BNK금융지주",
-      "detail": "2026년 4분기 · 예상 EPS 414",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/138930.KS/"
     },
     {
       "id": "2027-02-04|실적|035760|cj enm 실적 발표",
@@ -3687,7 +3672,7 @@
     "BEA official schedule": "ok:12",
     "BLS": "error:HTTPError",
     "BEA": "ok:0",
-    "Yahoo Finance": "ok:181",
+    "Yahoo Finance": "ok:180",
     "Finnhub": "ok:5"
   }
 }
