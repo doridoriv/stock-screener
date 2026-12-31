@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "collected_at": "2026-12-31 17:19 KST",
-  "range_start": "2025-12-31",
-  "range_end": "2027-12-31",
+  "collected_at": "2027-01-01 04:06 KST",
+  "range_start": "2026-01-01",
+  "range_end": "2028-01-01",
   "events": [
     {
       "id": "2026-01-09|고용|미국 고용보고서",
@@ -1160,21 +1160,6 @@
       "source_url": "https://finance.yahoo.com/quote/RTX/"
     },
     {
-      "id": "2027-01-26|실적|unp|유니온 퍼시픽 실적 발표",
-      "date": "2027-01-26",
-      "title": "유니온 퍼시픽 실적 발표",
-      "category": "실적",
-      "market": "미국",
-      "time_kst": "22:30 KST · 장 시작 전",
-      "symbol": "UNP",
-      "name": "유니온 퍼시픽",
-      "detail": "2026년 4분기 · 예상 EPS 3.34",
-      "importance": "기업",
-      "status": "예상",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com/quote/UNP/"
-    },
-    {
       "id": "2027-01-26|실적|jnj|존슨앤드존슨 실적 발표",
       "date": "2027-01-26",
       "title": "존슨앤드존슨 실적 발표",
@@ -1593,6 +1578,21 @@
       "status": "예상",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com/quote/ABT/"
+    },
+    {
+      "id": "2027-01-28|실적|unp|유니온 퍼시픽 실적 발표",
+      "date": "2027-01-28",
+      "title": "유니온 퍼시픽 실적 발표",
+      "category": "실적",
+      "market": "미국",
+      "time_kst": "22:30 KST · 장 시작 전",
+      "symbol": "UNP",
+      "name": "유니온 퍼시픽",
+      "detail": "2026년 4분기 · 예상 EPS 3.34",
+      "importance": "기업",
+      "status": "예상",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com/quote/UNP/"
     },
     {
       "id": "2027-01-28|실적|329180|hd현대중공업 실적 발표",
